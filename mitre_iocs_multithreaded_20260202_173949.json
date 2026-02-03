@@ -1,0 +1,4078 @@
+{
+  "metadata": {
+    "timestamp": "20260202_173949",
+    "matrices": [
+      "Mobile"
+    ],
+    "techniques_processed": 124,
+    "techniques_with_examples": 11,
+    "threads_used": 5
+  },
+  "summary": {
+    "total_procedure_examples": 173,
+    "examples_with_iocs": 48,
+    "total_ips": 145,
+    "total_md5": 255,
+    "total_sha1": 260,
+    "total_sha256": 366,
+    "total_emails": 37,
+    "total_iocs": 1063
+  },
+  "techniques": [
+    {
+      "technique_id": "T1663",
+      "technique_name": "Remote Access Software",
+      "technique_url": "https://attack.mitre.org/techniques/T1663/",
+      "matrix": "Mobile",
+      "procedure_examples": [
+        {
+          "id": "S1094",
+          "name": "BRATA",
+          "description": "BRATA can view a device through VNC.[1]",
+          "cited_references": [
+            1
+          ],
+          "iocs": {
+            "ips": [
+              "5.39.217.241"
+            ],
+            "md5": [
+              "2dfdce36a367b89b0de1a2ffc1052e24",
+              "e664bd7951d45d0a33529913cfbcbac0",
+              "220ec1e3effb6f4a4a3acb6b3b3d2e90"
+            ],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 4
+        },
+        {
+          "id": "S1092",
+          "name": "Escobar",
+          "description": "Escobar can use VNC to remotely control an infected device.[2]",
+          "cited_references": [
+            2
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "42758747b8592c683aa2b2162019ddfa",
+              "880ea6a14ea49e853634fbdc5015a024"
+            ],
+            "sha1": [],
+            "sha256": [
+              "a9d1561ed0d23a5473d68069337e2f8e7862f7b72b74251eb63ccc883ba9459f"
+            ],
+            "emails": [
+              "bill.toulas@bleepingcomputer.com",
+              "emailbill.toulas@bleepingcomputer.com"
+            ]
+          },
+          "ioc_count": 5
+        }
+      ]
+    },
+    {
+      "technique_id": "T1638",
+      "technique_name": "Adversary-in-the-Middle",
+      "technique_url": "https://attack.mitre.org/techniques/T1638/",
+      "matrix": "Mobile",
+      "procedure_examples": [
+        {
+          "id": "S0288",
+          "name": "KeyRaider",
+          "description": "Most KeyRaider samples hook SSLRead and SSLWrite functions in the itunesstored process to intercept device communication with the Apple App Store.[5]",
+          "cited_references": [
+            5
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0407",
+          "name": "Monokle",
+          "description": "Monokle can install attacker-specified certificates to the device's trusted certificate store, enabling an adversary to perform adversary-in-the-middle attacks.[6]",
+          "cited_references": [
+            6
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "2468185deade41e5f03ddbc3487ad921"
+            ],
+            "sha1": [
+              "bb56acf8b48900f62eb4e4380dcf7f5acfbdf80d",
+              "8886d72b087017b0cdca2f18b0005b6cb302e83d",
+              "5c7c83ab04858890d74d96cd1f353e24dec3ba66",
+              "1cba9fe852b05c4843922c123c06117191958e1d",
+              "9ae5549fdd90142985c3ae7a7e983d4fcb2b797f",
+              "e0576cd9831f1c6495408471fcacb1b54597ac24",
+              "717373f57ff4398316cce593af11bd45c55c9b91",
+              "af5d7ffe0d1561f77e979c189f22e11a33c7a407",
+              "a05b9af5f4c40129575cce321cd4b0435f89fba8",
+              "4a154eabd5a5bd6ad0203eea6ed68b31e25811d7"
+            ],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 11
+        },
+        {
+          "id": "S1062",
+          "name": "S.O.V.A.",
+          "description": "S.O.V.A. has included adversary-in-the-middle capabilities.[7]",
+          "cited_references": [
+            7
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [
+              "bD1bB3101fCc1A2724C3c5c4F10Fa062DF87E134"
+            ],
+            "sha256": [
+              "efb92fb17348eb10ba3a93ab004422c30bcf8ae72f302872e9ef3263c47133a7",
+              "b2e592c5cf8ccc944c06a11ff156efdfa4233fe46e2281bab3fd238f03b505e3",
+              "8a6889610a18296e812fabd0a4ceb8b75caadc5cec1b39e8173c3e0093fd3a57",
+              "dd8a5a1a8632d661f152f435b7afba825e474ec0d03d1c5ef8669fdc2b484165"
+            ],
+            "emails": []
+          },
+          "ioc_count": 5
+        }
+      ]
+    },
+    {
+      "technique_id": "T1603",
+      "technique_name": "Scheduled Task/Job",
+      "technique_url": "https://attack.mitre.org/techniques/T1603/",
+      "matrix": "Mobile",
+      "procedure_examples": [
+        {
+          "id": "S1083",
+          "name": "Chameleon",
+          "description": "Chameleon has used the AlarmManager API to schedule tasks.[3]",
+          "cited_references": [
+            3
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [
+              "0a6ffd4163cd96d7d262be5ae7fa5cfc3affbea822d122c0803379d78431e5f6",
+              "2211c48a4ace970e0a9b3da75ac246bd9abaaaf4f0806ec32401589856ea2434"
+            ],
+            "emails": []
+          },
+          "ioc_count": 2
+        },
+        {
+          "id": "S1231",
+          "name": "GodFather",
+          "description": "GodFather has utilized a timer to initiate a WebSocket connection.[4]",
+          "cited_references": [
+            4
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": [
+              "screenshot-2024-10-09@2.42.53.jpg",
+              "screenshot2024-10-09@2.42.53"
+            ]
+          },
+          "ioc_count": 2
+        },
+        {
+          "id": "S0536",
+          "name": "GPlayed",
+          "description": "GPlayed has used timers to enable Wi-Fi, ping the C2 server, register the device with the C2, and register wake locks on the system.[5]",
+          "cited_references": [
+            5
+          ],
+          "iocs": {
+            "ips": [
+              "5.9.33.226",
+              "172.110.10.171"
+            ],
+            "md5": [],
+            "sha1": [],
+            "sha256": [
+              "17b8665cdbbb94482ca970a754d11d6e29c46af6390a2d8e8193d8d6a527dec3",
+              "604deb75eedf439766896f05799752de268baf437bf89a7185540627ab4a4bd1",
+              "A342a16082ea53d101f556b50532651cd3e3fdc7d9e0be3aa136680ad9c6a69f"
+            ],
+            "emails": []
+          },
+          "ioc_count": 5
+        },
+        {
+          "id": "S0545",
+          "name": "TERRACOTTA",
+          "description": "TERRACOTTA has used timer events in React Native to initiate the foreground service.[6]",
+          "cited_references": [
+            6
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0558",
+          "name": "Tiktok Pro",
+          "description": "Tiktok Pro has contained an alarm that triggers every three minutes and timers for communicating with the C2.[7]",
+          "cited_references": [
+            7
+          ],
+          "iocs": {
+            "ips": [
+              "43.76.76.76.419"
+            ],
+            "md5": [
+              "B7933B37110507F05AF8DEBE76F2BA91",
+              "9fed52ee7312e217bd10d6a156c8b988"
+            ],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 3
+        }
+      ]
+    },
+    {
+      "technique_id": "T1430.002",
+      "technique_name": "Impersonate SS7 Nodes",
+      "technique_url": "https://attack.mitre.org/techniques/T1430/002/",
+      "matrix": "Mobile",
+      "procedure_examples": [
+        {
+          "id": "S0602",
+          "name": "Circles",
+          "description": "Circles can track the location of mobile devices.[6]",
+          "cited_references": [
+            6
+          ],
+          "iocs": {
+            "ips": [
+              "189.240.254.202",
+              "103.230.142.4",
+              "201.157.58.162",
+              "41.242.50.42",
+              "187.217.188.220",
+              "203.142.69.82",
+              "129.205.243.1",
+              "41.79.138.17",
+              "201.247.172.155",
+              "201.116.62.192",
+              "193.251.153.1",
+              "117.102.125.50",
+              "181.113.61.242",
+              "41.72.215.226",
+              "181.39.50.66",
+              "189.240.245.141",
+              "187.141.19.195",
+              "181.211.37.50",
+              "168.167.45.100",
+              "186.103.207.10",
+              "190.4.27.122",
+              "195.178.51.242",
+              "220.245.33.62",
+              "94.206.102.68",
+              "203.149.46.164",
+              "201.147.171.225",
+              "196.1.133.7",
+              "91.72.225.2",
+              "129.205.243.60",
+              "195.178.51.252",
+              "193.40.226.194",
+              "27.33.222.130",
+              "151.253.54.210",
+              "84.199.16.226",
+              "91.75.44.84",
+              "60.54.119.242",
+              "201.148.31.122",
+              "168.121.46.82",
+              "213.42.167.106",
+              "122.154.71.180",
+              "110.164.191.212",
+              "187.141.246.178",
+              "197.155.229.194",
+              "201.139.227.74",
+              "189.240.254.217",
+              "187.174.194.23",
+              "189.240.254.193",
+              "110.164.72.2",
+              "165.56.2.13",
+              "187.217.108.81",
+              "113.161.106.74",
+              "181.210.19.211",
+              "80.63.69.243",
+              "105.145.40.27",
+              "190.111.27.165",
+              "187.217.170.233",
+              "193.40.226.66",
+              "196.27.103.36",
+              "220.101.113.194",
+              "187.217.80.162",
+              "82.166.142.26",
+              "81.246.73.98",
+              "189.240.115.18",
+              "181.177.233.20",
+              "41.79.56.33",
+              "41.242.50.50",
+              "189.240.254.209",
+              "201.147.171.233"
+            ],
+            "md5": [
+              "f799cfd080b04b93a34df61fc007b096"
+            ],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 69
+        }
+      ]
+    },
+    {
+      "technique_id": "T1630",
+      "technique_name": "Indicator Removal on Host",
+      "technique_url": "https://attack.mitre.org/techniques/T1630/",
+      "matrix": "Mobile",
+      "procedure_examples": [
+        {
+          "id": "S1083",
+          "name": "Chameleon",
+          "description": "Chameleon has removed artifacts of its presence and has the ability to uninstall itself.[1]",
+          "cited_references": [
+            1
+          ],
+          "iocs": {
+            "ips": [
+              "1.61.35.24.64"
+            ],
+            "md5": [
+              "382e4022f901ebc2fa15a168a8dc5a20",
+              "2b33d114fb8f3bd7065b46889afc1c44",
+              "15243aa12a4e37db66278c16b50ee60d",
+              "DBDDF832B1F4C5EB38377076C26B130B",
+              "9f2b9c10e2d24e15da443d3c607edc0f",
+              "36b8c9f74c5fc5c1c4eae1d6efadab37",
+              "8cc3a9caed337dca0db40fb02db40fd9",
+              "ccc98403bff656bd7bf63aa15b9e9742",
+              "b8019c6df196812517c445f802143d08"
+            ],
+            "sha1": [
+              "a8afa19a4aa30b144387101a58e7f52335f24eeb",
+              "59c6ef85e25b688d8000e697ad2f3f7420dc7820",
+              "7c7261c6c046410af097ddb4ada7007ada78d51e",
+              "169bac058fe715dcee0625fe7e968396423800c9",
+              "26f9e235d2460d453671dfe96cc559e0cfcc159a",
+              "4efe3b31836f9a319a8ad9fcfe1f0502b94a8c8f",
+              "53d25f56db36e0f1bd802209d6b745e2e9e9e8ef"
+            ],
+            "sha256": [
+              "60b0e7e09fe91aa785b85315aad3850e7f47f70a5aab7ae9ef31ad1c50477f55",
+              "141e37754fa555e45eabe99ee7c854ab2d9f8b8ad89a73376f72c703602e3d17",
+              "55884b3b0018b42e500c8ca427d8ae3b3174d9efca5aa57b34eb9202cb84913a",
+              "ef0785dcdfe4fff99dc79bd89f1d1c2b207e67cb8fe6940127dd655ec202a770",
+              "a8724ac55eacfe1f27d9c3533d62d090ca6ce04c1c8e117ab8ba6dc3e819f424",
+              "be125a98ba01f1bd318271b5de8114da139e5f78449ab3eb69c5aa4934026aed",
+              "153410238d01773e5c705c6d18955793bd61cb2e82c5c7656e74563bb43b3ffa",
+              "cb507f6a2406274b56150f56bb7ef7cfd88f79600768f25b4a7d5441ec987835"
+            ],
+            "emails": []
+          },
+          "ioc_count": 25
+        },
+        {
+          "id": "S1231",
+          "name": "GodFather",
+          "description": "GodFather has requested for the WRITE_EXTERNAL_STORAGE permission to delete files in the device\u2019s external storage.[2]",
+          "cited_references": [
+            2
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": [
+              "contact@merklescience.com"
+            ]
+          },
+          "ioc_count": 1
+        },
+        {
+          "id": "C0054",
+          "name": "Operation Triangulation",
+          "description": "During Operation Triangulation, the threat actors deleted the initial exploitation message and exploit attachment.[3]",
+          "cited_references": [
+            3
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "ed1f9e435dc885292eab65620c51f3fb",
+              "0603a78f785ae7a5f48c40038151ca0a"
+            ],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 2
+        }
+      ]
+    },
+    {
+      "technique_id": "T1630.001",
+      "technique_name": "Uninstall Malicious Application",
+      "technique_url": "https://attack.mitre.org/techniques/T1630/001/",
+      "matrix": "Mobile",
+      "procedure_examples": [
+        {
+          "id": "S1094",
+          "name": "BRATA",
+          "description": "BRATA can uninstall itself and remove traces of infection.[1][2]",
+          "cited_references": [
+            1,
+            2
+          ],
+          "iocs": {
+            "ips": [
+              "210.10.5.0",
+              "23.44.214.22",
+              "210.10.5.39"
+            ],
+            "md5": [
+              "4203e31024d009c55cb8b1d7a4e28064",
+              "c117a6a508e14a879398dd6f37ed54a3",
+              "0ed97a1d0ce0c90c2a9ef2fbab555922",
+              "0603a78f785ae7a5f48c40038151ca0a",
+              "894ee4a790607d505a13c24955d2edbe",
+              "ed1f9e435dc885292eab65620c51f3fb",
+              "7fa953f9b978dc1f77d7abb273aa5ec1",
+              "5b6dec450e97e87f9a57fae15bae5d34",
+              "729f5b9d2761341175762c5f10652607",
+              "4b99fb9de0e31004525f99c8a8ea6e46",
+              "1d8cf2c9c12bf82bf3618becfec34ff7",
+              "10faaf528e636a046163bdb6753031b2"
+            ],
+            "sha1": [],
+            "sha256": [
+              "d9bc87ab45b0c786aa09f964a8101f6df7ea76895e2e8438c13935a356d9116b",
+              "e00240f62ec68488ef9dfde705258b025c613a41760138b5d9bdb2fb59db4d5e",
+              "f9dc40a7dd2a875344721834e7d80bf7dbfa1bf08f29b7209deb0decad77e992",
+              "2846c9dda06a052049d89b1586cff21f44d1d28f153a2ff4726051ac27ca3ba7",
+              "4cdbd105ab8117620731630f8f89eb2e6110dbf6341df43712a0ec9837c5a9be"
+            ],
+            "emails": [
+              "cleanshot-2025-07-14@22.04.06-300x199.jpg"
+            ]
+          },
+          "ioc_count": 21
+        },
+        {
+          "id": "S0480",
+          "name": "Cerberus",
+          "description": "Cerberus can uninstall itself from a device on command.[3]",
+          "cited_references": [
+            3
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [
+              "3f2ed928789c200e21fd0c2095619a346f75d84f76f1e54a8b3153385850ea63",
+              "cfd77ddc5c1ebb8498c899a68ea75d2616c1c92a0e618113d7c9e5fcc650094b",
+              "728a6ea44aab94a2d0ebbccbf0c1b4a93fbd9efa8813c19a88d368d6a46b4f4f",
+              "ffa5ac3460998e7b9856fc136ebcd112196c3abf24816ccab1fbae11eae4954c",
+              "6ac7e7ed83b4b57cc4d28f14308d69d062d29a544bbde0856d5697b0fc50cde4",
+              "fe28aba6a942b6713d7142117afdf70f5e731c56eff8956ecdb40cdc28c7c329"
+            ],
+            "emails": []
+          },
+          "ioc_count": 6
+        },
+        {
+          "id": "S1092",
+          "name": "Escobar",
+          "description": "Escobar can uninstall itself and other applications.[4]",
+          "cited_references": [
+            4
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "42758747b8592c683aa2b2162019ddfa",
+              "880ea6a14ea49e853634fbdc5015a024"
+            ],
+            "sha1": [],
+            "sha256": [
+              "a9d1561ed0d23a5473d68069337e2f8e7862f7b72b74251eb63ccc883ba9459f"
+            ],
+            "emails": [
+              "bill.toulas@bleepingcomputer.com",
+              "emailbill.toulas@bleepingcomputer.com"
+            ]
+          },
+          "ioc_count": 5
+        },
+        {
+          "id": "S1062",
+          "name": "S.O.V.A.",
+          "description": "S.O.V.A. can uninstall itself.[5]",
+          "cited_references": [
+            5
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [
+              "bD1bB3101fCc1A2724C3c5c4F10Fa062DF87E134"
+            ],
+            "sha256": [
+              "efb92fb17348eb10ba3a93ab004422c30bcf8ae72f302872e9ef3263c47133a7",
+              "b2e592c5cf8ccc944c06a11ff156efdfa4233fe46e2281bab3fd238f03b505e3",
+              "8a6889610a18296e812fabd0a4ceb8b75caadc5cec1b39e8173c3e0093fd3a57",
+              "dd8a5a1a8632d661f152f435b7afba825e474ec0d03d1c5ef8669fdc2b484165"
+            ],
+            "emails": []
+          },
+          "ioc_count": 5
+        },
+        {
+          "id": "S1055",
+          "name": "SharkBot",
+          "description": "SharkBot has C2 commands that can uninstall the app from the infected device.[6]",
+          "cited_references": [
+            6
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "1441fb792a5b44ea9fec7f34c66c2c03",
+              "b64ec62ef106422d957eef4ab78c667b",
+              "63c51b4f57f74fca84afd41c53f25fa8"
+            ],
+            "sha1": [
+              "2798f9f41396d675a576242ad3027909ef2a122d"
+            ],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 4
+        },
+        {
+          "id": "S0427",
+          "name": "TrickMo",
+          "description": "TrickMo can uninstall itself from a device on command by abusing the accessibility service.[7]",
+          "cited_references": [
+            7
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "51c975149842fd73b597c36670ab3889",
+              "8a9dda206412ff31f03bf765c0a6b528",
+              "9282e88a2665d8b19dadb6668fe086fd",
+              "61ac0fc65e83ce1d2eea97772c148e89",
+              "a27dd47fa802878abcfd8cfc0ead27f8",
+              "38013f320b622dd16c46abace3f7235e",
+              "aa4f5dbf575231690aeb61491fed7653",
+              "2f46880a2d4619eae087f3699955d65a",
+              "69150b0207da6044de15c93c085e88e3",
+              "bf5f1bc1d22a37b7b50b2e8cc6ac9710",
+              "afc10b29c6f0fb266917da9e01f83784",
+              "bf8b631bc233812370012fa13da21a2d",
+              "e211380c428dc713e565a7d5ed063453",
+              "c53b992b35f5ca98e25330a02d295299",
+              "c7d8c8a31404fb2a97939ee4096001bf",
+              "05b6026f2216ebdca8bcff6be85b85d3",
+              "71faed3ee09a7b322714fbf0732d2b3f",
+              "70264651675213ed7f7cc5a02a00f621",
+              "24f99d6b7c4ddaab098e859bb80a2bd4",
+              "608659860599ddb41f9f89c649e51a3a",
+              "d61b3f783816172e2430bc799c4e1f58",
+              "b4a62f4105057beb9158cca91124e50e",
+              "59d2a696a28b988a97efcea4cc5600a1",
+              "1165cd0a474aff37ed008e756f1e4f7f",
+              "7842899024219bcbdb5e72c946870b79",
+              "30313e00669f877069f15dd099f23454",
+              "d30c41c1c7a4511befbe3e285d76955a",
+              "b71fd9c4975562f3350b5f3e3e4e5af6",
+              "c806e36cec51977735a4ad7c9a42d740",
+              "711ad564e3a268c6369631bf501f356b",
+              "d4fb79213241a4c0f18ac81557d5fa14",
+              "1aed4adc816b8d60cdf59e3cc7a93434",
+              "29e16b8b6492a45657744888fb76a272",
+              "e34dab5d39b88b89793d4d12b4bf8dac",
+              "8bfe9f0acb55448748772c5b315c99bb",
+              "fc557e264315429b6a75c5bd07ed006f",
+              "6c7f3d09d89d6fd92b58825e71d86fd3",
+              "0a6aff292f5cc42142779cde92054524",
+              "55363444860a24db3d70e267bce0f5c1",
+              "f774e7db89ab4a0f4e6755272dbd2e8b",
+              "d54c23ba76bd8648119795790ae83779"
+            ],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 41
+        }
+      ]
+    },
+    {
+      "technique_id": "T1521.002",
+      "technique_name": "Asymmetric Cryptography",
+      "technique_url": "https://attack.mitre.org/techniques/T1521/002/",
+      "matrix": "Mobile",
+      "procedure_examples": [
+        {
+          "id": "S0529",
+          "name": "CarbonSteal",
+          "description": "CarbonSteal has performed rudimentary SSL certificate validation to verify C2 server authenticity before establishing a SSL connection.[1]",
+          "cited_references": [
+            1
+          ],
+          "iocs": {
+            "ips": [
+              "213.128.81.82"
+            ],
+            "md5": [
+              "9E3E5C9A8C81DB118734DB58FDDE4BA7",
+              "2E41371E988DFD35EC6C5CB30C768883",
+              "6B78E704225D7A46F291C0199163DEFD",
+              "C7F9A4131F59E611A5E6CC4D24C0A164",
+              "1EDA29AD1C59E611A5E6CC4D24C0A164",
+              "22DA29AD1C59E611A5E6CC4D24C0A164",
+              "20DA29AD1C59E611A5E6CC4D24C0A164",
+              "C8F9A4131F59E611A5E6CC4D24C0A164",
+              "21DA29AD1C59E611A5E6CC4D24C0A164",
+              "45BC762CCD0A49C685BA1289BB08957A",
+              "3774040D1759E611A5E6CC4D24C0A164",
+              "1FDA29AD1C59E611A5E6CC4D24C0A164",
+              "5D20892493BFDB11914A8590D31508C8",
+              "7E2172553ADA6737EF917F0D4720B644",
+              "E150E7F3F164E143ED3BE7681DBF40BB",
+              "ab959740ad32f7c72eaa04a4d449c866",
+              "3974040D1759E611A5E6CC4D24C0A164",
+              "250329C2B5F74F01A5CE84902F3FF02D",
+              "C9F9A4131F59E611A5E6CC4D24C0A164",
+              "CAF9A4131F59E611A5E6CC4D24C0A164"
+            ],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 21
+        },
+        {
+          "id": "S0555",
+          "name": "CHEMISTGAMES",
+          "description": "CHEMISTGAMES has used HTTPS for C2 communication.[2]",
+          "cited_references": [
+            2
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0507",
+          "name": "eSurv",
+          "description": "eSurv\u2019s Android version has used public key encryption for C2 communication.[3]",
+          "cited_references": [
+            3
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1067",
+          "name": "FluBot",
+          "description": "FluBot has encrypted C2 message bodies with RSA and encoded them in base64.[4]",
+          "cited_references": [
+            4
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "C0054",
+          "name": "Operation Triangulation",
+          "description": "During Operation Triangulation, the threat actors used RSA to encrypt C2 communication.[5]",
+          "cited_references": [
+            5
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1055",
+          "name": "SharkBot",
+          "description": "SharkBot has used RSA to encrypt the symmetric encryption key used for C2 messages.[6]",
+          "cited_references": [
+            6
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0549",
+          "name": "SilkBean",
+          "description": "SilkBean has used HTTPS for C2 communication.[1]",
+          "cited_references": [
+            1
+          ],
+          "iocs": {
+            "ips": [
+              "213.128.81.82"
+            ],
+            "md5": [
+              "9E3E5C9A8C81DB118734DB58FDDE4BA7",
+              "2E41371E988DFD35EC6C5CB30C768883",
+              "6B78E704225D7A46F291C0199163DEFD",
+              "C7F9A4131F59E611A5E6CC4D24C0A164",
+              "1EDA29AD1C59E611A5E6CC4D24C0A164",
+              "22DA29AD1C59E611A5E6CC4D24C0A164",
+              "20DA29AD1C59E611A5E6CC4D24C0A164",
+              "C8F9A4131F59E611A5E6CC4D24C0A164",
+              "21DA29AD1C59E611A5E6CC4D24C0A164",
+              "45BC762CCD0A49C685BA1289BB08957A",
+              "3774040D1759E611A5E6CC4D24C0A164",
+              "1FDA29AD1C59E611A5E6CC4D24C0A164",
+              "5D20892493BFDB11914A8590D31508C8",
+              "7E2172553ADA6737EF917F0D4720B644",
+              "E150E7F3F164E143ED3BE7681DBF40BB",
+              "ab959740ad32f7c72eaa04a4d449c866",
+              "3974040D1759E611A5E6CC4D24C0A164",
+              "250329C2B5F74F01A5CE84902F3FF02D",
+              "C9F9A4131F59E611A5E6CC4D24C0A164",
+              "CAF9A4131F59E611A5E6CC4D24C0A164"
+            ],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 21
+        },
+        {
+          "id": "S1216",
+          "name": "TriangleDB",
+          "description": "TriangleDB has encrypted data using RSA.[5]",
+          "cited_references": [
+            5
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        }
+      ]
+    },
+    {
+      "technique_id": "T1636.002",
+      "technique_name": "Call Log",
+      "technique_url": "https://attack.mitre.org/techniques/T1636/002/",
+      "matrix": "Mobile",
+      "procedure_examples": [
+        {
+          "id": "S1061",
+          "name": "AbstractEmu",
+          "description": "AbstractEmu can access device call logs.[1]",
+          "cited_references": [
+            1
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0309",
+          "name": "Adups",
+          "description": "Adups transmitted call logs.[2]",
+          "cited_references": [
+            2
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1095",
+          "name": "AhRat",
+          "description": "AhRat can collect the device\u2019s call log.[3]",
+          "cited_references": [
+            3
+          ],
+          "iocs": {
+            "ips": [
+              "210.10.5.0",
+              "13.228.247.118",
+              "34.87.78.222",
+              "4.4.8.7",
+              "23.59.80.172"
+            ],
+            "md5": [],
+            "sha1": [
+              "C73AFFAF6A9372C12D995843CC98E2ABC219F162",
+              "E97C7AC722D30CCE5B6CC64885B1FFB43DE5F2DA",
+              "C0EBCC9A10459497F5E74AC5097C8BD364D93430",
+              "0E7F5E043043A57AC07F2E6BA9C5AEE1399AAD30"
+            ],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 9
+        },
+        {
+          "id": "S0304",
+          "name": "Android/Chuli.A",
+          "description": "Android/Chuli.A stole call logs.[4]",
+          "cited_references": [
+            4
+          ],
+          "iocs": {
+            "ips": [
+              "64.78.161.133",
+              "64.78.161.33"
+            ],
+            "md5": [
+              "ed1f9e435dc885292eab65620c51f3fb",
+              "0b8806b38b52bebfe39ff585639e2ea2",
+              "c4c4077e9449147d754afd972e247efc",
+              "0603a78f785ae7a5f48c40038151ca0a"
+            ],
+            "sha1": [],
+            "sha256": [],
+            "emails": [
+              "wastraced@com-eq3.net"
+            ]
+          },
+          "ioc_count": 7
+        },
+        {
+          "id": "S0292",
+          "name": "AndroRAT",
+          "description": "AndroRAT collects call logs.[5][6]",
+          "cited_references": [
+            5,
+            6
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "04af49205c230736b4363fbb1ba887c3",
+              "ad57ff1546b4e3e493a0d16eb09e3ad9"
+            ],
+            "sha1": [
+              "37e59c1b32684cedb341584387ab75990749bde7",
+              "1a2ec73fa90d800056516a8bdb0cc4da76f82ade",
+              "0172526faf5d0c72122febd2fb96e2a01ef0eff8",
+              "c77b8de689caee312a29d30094be72b18eca778d",
+              "0116b053d8ed6d864f83351f306876c47ad1e227",
+              "fa8c800224786bab5a436b46acd2c223edda230e",
+              "2b873878b4cfbe0aeab32aff8890b2e6ceed1804",
+              "3ab4ce4b3a44c96d6c454efcece774b33335dda2",
+              "ff73d3c649703f11d095bb92c956fe52c1bf5589",
+              "7d47ae3114f08ecf7fb473b7f5571d70cf2556da",
+              "e7e0ba30878de73597a51637f52e20dc94ae671d",
+              "23b28275887c7757fa1d024df3bd7484753bba37",
+              "f898794563fa2ae31218e0bb8670e08b246979c9",
+              "e57c88b302d39f4b1da33c6b781557fed5b8cece",
+              "6caae6853d88fc35cc150e1793fef5420ff311c6",
+              "c3a39dc22991fcf2455b8b6b479eda3009d6d0fd",
+              "93e98e9c4cf7964ea4e7a559cdd2720afb26f7f7",
+              "4be6e7e7fb651c51181949cc1a2d20f61708371a",
+              "d7a770233848f42c5e1d5f4b88472f7cb12d5f3d",
+              "c75b46b50b78e25e09485556acd2e9862dce3890",
+              "998d401edba7a9509546511981f8cd4bff5bc098",
+              "21ef1f7df01a568014a92c1f8b41c33d7b62cb40",
+              "42cdfe465ed996c546c215a8e994a82fea7dc24c",
+              "137a7dc1c33dc04e4f00714c074f35c520f7bb97",
+              "c0fcf4fcfd024467aed379b07166f2f7c86c3200",
+              "ddf5bb366c810e4d524833dcd219599380c86e7a",
+              "1990fa48702c52688ce6da05b714a1b3e634db76",
+              "52485ae219d64daad6380abdc5f48678d2fbdb54",
+              "72fa5250069639b6ac4f3477b85f59a24c603723"
+            ],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 31
+        },
+        {
+          "id": "S1079",
+          "name": "BOULDSPY",
+          "description": "BOULDSPY can access device call logs.[7]",
+          "cited_references": [
+            7
+          ],
+          "iocs": {
+            "ips": [
+              "192.99.251.49",
+              "149.56.92.127",
+              "192.99.251.50",
+              "192.99.251.54",
+              "192.99.251.51",
+              "84.234.96.117"
+            ],
+            "md5": [],
+            "sha1": [
+              "5446e0cf2de0a888571ef1d521b9ada7b34ef33e",
+              "73c93be188f88755ed690266063223e141fdb9ff",
+              "f3b135555ae731b5499502f3b69724944ab367d5",
+              "02c4969c45fd7ac913770f9db075eadf9785d3a7",
+              "43a92743c8264a8d06724ab80139c0d31e8292ee",
+              "af999714aec75a64529c59f1e8de4c669adfa97a",
+              "db650b0eaffa21b63ce84d31b2bd09720da9491e",
+              "5168610b73f50661b998e95a74be25bfe749b6ef",
+              "75a6c724f43168346b177a60c81ca179a436246f",
+              "43f5506b960914ab76ffaf531cdd51dd86df22f2",
+              "bc826967c90acc08f1f70aa018f5d13f31521b92",
+              "7208dc915a800fe5c5eaf599084147a8afeba991",
+              "965d118cb80ccdbc6e95e530a314cb4b85ae1b42",
+              "67a3def7ad736df94c8c50947f785c0926142b69",
+              "da3c0cfd432b53a602ce7dc5165848b88411d9c9",
+              "8afc495b6632ce9ef812a971f71ae82d39d7e7e9",
+              "69894818ba1dc8bfffe9fb384abf77d991379aaa",
+              "02ac97b090a6b2a1b14bad839deec7d966f5642c",
+              "63ff362f58c7b6dec8ea365a5dbc6a88ec09dacf",
+              "dd66dcb8db678d10f9589a12745ec2e575e4f5eb",
+              "08fd24e4514793b29b7bd2c29f9e5c15ffc9bada",
+              "7537ac1658100efaf6558eed4a3f732208b393ab"
+            ],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 28
+        },
+        {
+          "id": "C0033",
+          "name": "C0033",
+          "description": "During C0033, PROMETHIUM used StrongPity to collect call logs.[8]",
+          "cited_references": [
+            8
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0425",
+          "name": "Corona Updates",
+          "description": "Corona Updates can collect the device\u2019s call log.[9]",
+          "cited_references": [
+            9
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1243",
+          "name": "DCHSpy",
+          "description": "DCHSpy has accessed the device\u2019s call log.[10]",
+          "cited_references": [
+            10
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0550",
+          "name": "DoubleAgent",
+          "description": "DoubleAgent has accessed the call logs.[11]",
+          "cited_references": [
+            11
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1054",
+          "name": "Drinik",
+          "description": "Drinik can request the READ_CALL_LOG permission.[12]",
+          "cited_references": [
+            12
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0320",
+          "name": "DroidJack",
+          "description": "DroidJack captures call data.[13]",
+          "cited_references": [
+            13
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1092",
+          "name": "Escobar",
+          "description": "Escobar can access the device\u2019s call log.[14]",
+          "cited_references": [
+            14
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0405",
+          "name": "Exodus",
+          "description": "Exodus Two can exfiltrate the call log.[15]",
+          "cited_references": [
+            15
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1080",
+          "name": "Fakecalls",
+          "description": "Fakecalls can access the device\u2019s call log.[16]",
+          "cited_references": [
+            16
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0182",
+          "name": "FinFisher",
+          "description": "FinFisher accesses and exfiltrates the call log.[17]",
+          "cited_references": [
+            17
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0551",
+          "name": "GoldenEagle",
+          "description": "GoldenEagle has collected call logs.[11]",
+          "cited_references": [
+            11
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0421",
+          "name": "GolfSpy",
+          "description": "GolfSpy can obtain the device\u2019s call log.[18]",
+          "cited_references": [
+            18
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0544",
+          "name": "HenBox",
+          "description": "HenBox has collected all outgoing phone numbers that start with \"86\".[19]",
+          "cited_references": [
+            19
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1077",
+          "name": "Hornbill",
+          "description": "Hornbill can gather device call logs.[20]",
+          "cited_references": [
+            20
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0463",
+          "name": "INSOMNIA",
+          "description": "INSOMNIA can retrieve the call history.[21]",
+          "cited_references": [
+            21
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1185",
+          "name": "LightSpy",
+          "description": "LightSpy has accessed the device\u2019s call log.[22][23][24][25][26]",
+          "cited_references": [
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0407",
+          "name": "Monokle",
+          "description": "Monokle can retrieve call history.[27]",
+          "cited_references": [
+            27
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0399",
+          "name": "Pallas",
+          "description": "Pallas accesses and exfiltrates the call log.[17]",
+          "cited_references": [
+            17
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0316",
+          "name": "Pegasus for Android",
+          "description": "Pegasus for Android accesses call logs.[28]",
+          "cited_references": [
+            28
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0289",
+          "name": "Pegasus for iOS",
+          "description": "Pegasus for iOS captures call logs.[29]",
+          "cited_references": [
+            29
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1241",
+          "name": "RatMilad",
+          "description": "RatMilad has accessed the device\u2019s call log.[30]",
+          "cited_references": [
+            30
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0539",
+          "name": "Red Alert 2.0",
+          "description": "Red Alert 2.0 can collect the device\u2019s call log.[31]",
+          "cited_references": [
+            31
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0549",
+          "name": "SilkBean",
+          "description": "SilkBean can access call logs.[11]",
+          "cited_references": [
+            11
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1195",
+          "name": "SpyC23",
+          "description": "SpyC23 can exfiltrate the call log.[32]",
+          "cited_references": [
+            32
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0324",
+          "name": "SpyDealer",
+          "description": "SpyDealer harvests phone call history from victims.[33]",
+          "cited_references": [
+            33
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0328",
+          "name": "Stealth Mango",
+          "description": "Stealth Mango uploads call logs.[34]",
+          "cited_references": [
+            34
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1082",
+          "name": "Sunbird",
+          "description": "Sunbird can exfiltrate call logs.[20]",
+          "cited_references": [
+            20
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0329",
+          "name": "Tangelo",
+          "description": "Tangelo contains functionality to gather call logs.[34]",
+          "cited_references": [
+            34
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1069",
+          "name": "TangleBot",
+          "description": "TangleBot can request permission to view call logs.[35]",
+          "cited_references": [
+            35
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0558",
+          "name": "Tiktok Pro",
+          "description": "Tiktok Pro can collect the device\u2019s call logs.[36]",
+          "cited_references": [
+            36
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0418",
+          "name": "ViceLeaker",
+          "description": "ViceLeaker can collect the device\u2019s call log.[37]",
+          "cited_references": [
+            37
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0506",
+          "name": "ViperRAT",
+          "description": "ViperRAT can collect the device\u2019s call log.[38]",
+          "cited_references": [
+            38
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0489",
+          "name": "WolfRAT",
+          "description": "WolfRAT can collect the device\u2019s call log.[39]",
+          "cited_references": [
+            39
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        }
+      ]
+    },
+    {
+      "technique_id": "T1424",
+      "technique_name": "Process Discovery",
+      "technique_url": "https://attack.mitre.org/techniques/T1424/",
+      "matrix": "Mobile",
+      "procedure_examples": [
+        {
+          "id": "S0440",
+          "name": "Agent Smith",
+          "description": "Agent Smith checks if a targeted application is running in user-space prior to infection.[2]",
+          "cited_references": [
+            2
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "66b302100c62bb9deebc50ef120f3fa1"
+            ],
+            "sha1": [],
+            "sha256": [
+              "1c54b0decc5bd0c74ae80b366a865112c10a790d71d437b6657dc1ac5cf80346"
+            ],
+            "emails": []
+          },
+          "ioc_count": 2
+        },
+        {
+          "id": "S0422",
+          "name": "Anubis",
+          "description": "Anubis can collect a list of running processes.[3]",
+          "cited_references": [
+            3
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1215",
+          "name": "Binary Validator",
+          "description": "Binary Validator has obtained a list of running processes.[4]",
+          "cited_references": [
+            4
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "ac2444e7f7b0a4b084ad8c9ae8ac26c8",
+              "3d527800ad9418b025340775eaf6454c",
+              "0603a78f785ae7a5f48c40038151ca0a",
+              "ed1f9e435dc885292eab65620c51f3fb",
+              "07d2143cea9fe70f7a0fcc653a002403",
+              "c66cc1d90cce4e9cb6b631e063c83d61",
+              "da5d3c0d3ad8df77ff6f331066636e42",
+              "c99218578c03cfe347fababc838dd9f2",
+              "adb9e4b7a75eccc37f6941a5cbc7685b",
+              "527bb38d4716c019b65da64d0f851a70"
+            ],
+            "sha1": [
+              "6e9cd17fcc8b14cc860ce980c5e919494a10eec9",
+              "a5a93e8d48fdef8c02066b9020445b50ebc81a8f",
+              "a468613d31c90ac94bbd313bc70c5c6638c91603",
+              "10509067ba5d9d985e932ea77f089491dee1611d"
+            ],
+            "sha256": [
+              "ff2f223542bbc243c1e7c6807e4c80ddad45005bcd78a77f8ec91de29deb2f6e",
+              "64f36b0b8ef62634a3ec15b4a21700d32b3d950a846daef5661b8bbca01789dc",
+              "c2393fceab76776e19848c2ca3c84bea0ed224ac53206c48f1c5fd525ef66306",
+              "7e779a019f250d8cec9761d1230296236a8b714743df42c49ce8daf818d542e7"
+            ],
+            "emails": []
+          },
+          "ioc_count": 18
+        },
+        {
+          "id": "S1225",
+          "name": "CherryBlos",
+          "description": "CherryBlos has used the Accessibility Service to monitor when a wallet application has launched.[5]",
+          "cited_references": [
+            5
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "47ce60d92d94610907e7a2cbd6fbca69",
+              "73d48bc3ed70be81f869353a9360ab96",
+              "f65891607efbe75b84a8031849cec6c7",
+              "3a8bb3715b6ad0027e9f614f738e2a38",
+              "899004cc02c33efc1f6694b1aee587fd",
+              "e86e6ef1cd6d0156930c56b6a30ba17f"
+            ],
+            "sha1": [
+              "78f5d0d751a5b3f7756317834b9fcb4227cb7fe3",
+              "f76985062c394463e6a15e40bc2a48c5fb7fd6ba"
+            ],
+            "sha256": [],
+            "emails": [
+              "tm_research@trendmicro.com"
+            ]
+          },
+          "ioc_count": 9
+        },
+        {
+          "id": "S0421",
+          "name": "GolfSpy",
+          "description": "GolfSpy can obtain a list of running processes.[6]",
+          "cited_references": [
+            6
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "47ce60d92d94610907e7a2cbd6fbca69",
+              "73d48bc3ed70be81f869353a9360ab96",
+              "f65891607efbe75b84a8031849cec6c7",
+              "3a8bb3715b6ad0027e9f614f738e2a38",
+              "899004cc02c33efc1f6694b1aee587fd",
+              "e86e6ef1cd6d0156930c56b6a30ba17f"
+            ],
+            "sha1": [],
+            "sha256": [],
+            "emails": [
+              "tm_research@trendmicro.com"
+            ]
+          },
+          "ioc_count": 7
+        },
+        {
+          "id": "S0544",
+          "name": "HenBox",
+          "description": "HenBox can obtain a list of running processes.[7]",
+          "cited_references": [
+            7
+          ],
+          "iocs": {
+            "ips": [
+              "60.191.57.35",
+              "222.139.212.16",
+              "59.188.196.172",
+              "47.90.81.23",
+              "222.239.91.30"
+            ],
+            "md5": [
+              "95f50fb917a084f1e41fcd1a4c986140"
+            ],
+            "sha1": [],
+            "sha256": [
+              "b5598c4a26f3b4a143a413c46935f0506afd7e400ecf4c6ca05595e83d8dc2c7",
+              "a3deca8203792d4b34242e8f5d0f7e2e3d054f08d74885ab7ff6f3a6f4b2578a",
+              "ec2e060ac633978b9b700aa95784255b9796f4fb51c188b1c79d5947df07bf98",
+              "3417899195780c8186356d49bc53b600b3b0e49aae83d9aeb27e518b6964be04",
+              "2db13b0cdede04b1b050744114e6c849e5e527b37bcd22984b265dff874dd411",
+              "66eec9ffa2906e56656e649d5b632526e829d7142a75cd27a006bf82775e8c45",
+              "3b345ffe7fac9aef0c9e0be3f01e8f9e1f3e0442849cc0e3f979b9866465b6bc",
+              "89ef65813bccb8197da4af68ba8f9e8e123f3aad4ed41736f8039ad2c6817a25",
+              "fed084773542120fe77b880fc136bd20979cddc286b75b651d01aa6e32234b2d",
+              "b779a7a05c226a14c2f4bad1f22c493a2a9de8b988b01602fbe60d1f6dc2ba8c",
+              "45e7dc9c0e33d4754384365a60604c66d72356a994cbed8e8eab8796cf1579e2",
+              "4ecf03a1eaa0255340a41e48728be1d50dab724b72f9096a1f537fa578e76d17",
+              "0387baebb2b0c678e46e7291325e91118c53a3206d73c1145c082b10cf6a65f1",
+              "7bf0e70fb4ffca19880fecdeb7e7e5d0fb4681064a98c71056cbb29c80ed6119",
+              "92c5fdf61b378e5252b0eb70a5cfd7af2d27c915aece48e32b9c2ba04a5fa5b3",
+              "ffc3f886d142c5df35b8eb1c2aee77e553a74657b6054e596e8347b4f0c0975e",
+              "cf36fb6f2d4029876f50d6a1eb9eafb13eb0bc6a57e179172ffe67a305f33c41",
+              "1749df47cf37c09a92b6a56b64b136f15ec59c4f55ec835b1e569c88e1c6e684",
+              "6f0de72ee2df4206102c1ff93955fef07cee84a1ba280ef3eda3db9a7eafb22e",
+              "3d714e1c02c4baf37008fb2537b02c0c1f524fa49263f3400f97f9ef12f2c907",
+              "4eb768b52b687de49c7da8845bbd7671e2e076fe64bf23596a409108ef3fbbbc",
+              "444e73bd1020d08dc2901a041d675db1060815914024855daeddbc201e3ad4ee",
+              "8b78f469f3eda0cb02cfbf5598f0a7449cb63b7181d7fd5037ebb9cb8aff30a4",
+              "5fff623781636b2af95327293f246e0d83b90012f067a8c9e6c2b5869e606465",
+              "C11b963e2df167766e32b14fb05fd71409092092db93b310a953e1d0e9ec9bc3",
+              "12759f7fd01ffdea97954be5404d7e43a3941a7388129e7b6ace85f56b500cd8",
+              "f0fd8c5f4487df7592e5b7fa02f19f23d3ad43f5aaab84257cc560bf5ea76f1e",
+              "b48edd2270b1aeb014291eb3ac2aaa1d4b7ee4694965d0de2c0978b2feae946d",
+              "5010236b481d8d2ebc45ee95154f10ffbb317eced86401486f63276520049896",
+              "4cbb5a0d9b6f64dc9d8dd9aaac5651649e24b2cd7248eb9db32191102559ab9c",
+              "d3d5a43a2a4f054d41acf6d5f5c1d4d87c7027d880172c3167eaa19f99db43db",
+              "0efaf91842a7e45562e97bda369efa6e14f98bf9d63782ec9c323fa246da549a",
+              "2510aa8736c5462e8784f1cf494716bb923f97645899c73c56ead1ff58b35499",
+              "51714b8f34db94cbd8916374af4d8e63b56ef41fa819d2d697f1a3975a32960e",
+              "0589bed1e3b3d6234c30061be3be1cc6685d786ab3a892a8d4dae8e2d7ed92f7",
+              "2a7e456d2700ba13af48efdcf1f699bf51b6901a3ba5c80c009aaaca86235e5d",
+              "8a28fed36cf0d8640c7086770614e33d3788200bc7b0b408873873cd17e31653",
+              "b098be6fd1859ee70ef123c59d5e2a1db435f990c9378b41af0c005f76ba24f2",
+              "2782265ddd3a0d94d4f2622366b3401002dcfe1a9b99b7cbf6d5e824ff14d728",
+              "a6c7351b09a733a1b3ff8a0901c5bdefdc3b566bfcedcdf5a338c3a97c9f249b",
+              "efa3cd45e576ef8ab22d40fc9814456d06a6eeeaeada829c16122a39cb101dbf",
+              "75fef2a0f05ae2ad971b01041fd3ed5ceacce306d78930bc2eba190c39799bc7",
+              "a1e465d905434d5dae3bb7acb7c148ef8ed0d341a6d9121d09adbc126cc3a907",
+              "b0bbcee232f27a1b366f8a7ed1d2c3056f9a67fa70e42c1fa7cfb7c778df8cb5",
+              "c153ed3b2ae96cb2ec55294f89180302f89e9dbca6a192eec7bd4f3591b8252e",
+              "7f76f102ab233528ce3cb111ae3b026cf16b3233c6bf3002de8a0daea3ebc0d7",
+              "b2966c2702285d2cad851bae72fe22136d7975a2a50b43a855447703146c63f0",
+              "286bd20f3ea944703c8c87e66708d6b32046a640863afba7f3c4c72dc28d37d1",
+              "3c2109adf469bfc6c320ac824355f97a2b0f5ff01891d1affcd1a5b017c97195",
+              "801d54f829668487c2ed28dc56beb6f156a6100a3be12805e1104fb9f68f6a00",
+              "efff4243b6143c937509f52dbe7c4e40ceb2eb226f7cc1c96d8cf9f287668e37",
+              "f28761f897e3a0e1dcdb0a993076a1cc48a1b17361d3f401aa917406332a79f1",
+              "740a54e1f89cb321d13396987fd26d52c6c66c49894283c6d9889156e063ecb3",
+              "1b168603010e5179d001f78e47176296776938dde2351ca2250f2977eff043d0",
+              "a728c653b9c7be4b058eff329afb826db755fdddc4e10ba67191816db7dbeac0",
+              "53238af90efd8531686432245c516db04cd163584a811d6e5835a42fe738fbab",
+              "f88c84156d8e9fdec6f5c400135277ecd03e4b1d95e7d3b6f5b8c8a77eeb055f",
+              "ce0a078d12698cfca9c4a00dcb6cb2425956538f271e6a151a0e646677ed4ae9",
+              "9192602e5a3488c322025991ca7abcbdc8f916e08f279004a94cec8eb9f220b4",
+              "59ca2754279d9cba40334c35907e2e1fc6fd2888b2c180e5b0b8d73accbb40f2",
+              "b8f785a6581bf438b1947e498b8f2255607440347d8f8b5cb31f3b98427330e6",
+              "b82785a6d488798c43f9dba0dd3f6cf8a4b03b308203452f641456dde09bedd8",
+              "1d4dadae0c696fde2fef99eb99188509dc0d5fbac7ee07d4f0d5a92dcc922ad7",
+              "0fa384198ae9550e008e97fa38e8a56c4398fc91e12eddba713966bfed107130",
+              "0e31575bf0001d818d87aa134e728f62e7f2d27ff9437897303eb8ae1962a865",
+              "4d1e37e5840e8a4d5ae0f60cf33c593f595af200fbf998c3af809fd0c225c475",
+              "184e5cbebef4ee591351cfaa1130d57419f70eb95c6387cb8ec837bd2beb14d6",
+              "4f6173659e2c23835228f2e05daacecb618c099878d0028dd9a52b9682de2ac4",
+              "6a5998faa2be7d8b44f23cd5e02c9e3fa4a22bdba32e4663780aa035bddef239",
+              "3c62d00a9740c49cf01fb7635260ff71e0ac44cf80da749ca4101869120f2233",
+              "198ff17259ad377fae62ca49daaed0d9313831d5a12b16a79dd54045eb6909b8",
+              "8095cf4f6aec1983bd9f81ca85c1b27415e200b315f757613afb4f0334c99f0b",
+              "dee79253deaaa57af0fddb2c8ec5d4cc0546dfe3c1d05c2916a44a37eef3d9f8",
+              "c4ee98d58d38f6109d843955277f1a37bfb138a14113c6cb38bcb6eb857d4977",
+              "d0e58c3e9d881f875532d1bb8bee63e4ac8728458708361f754db97fba6be22e",
+              "7ffc1afd5749e7731f4161a6348205555e5892f1bd3446b6d0c5e7bbaa5917e3",
+              "7ba216b88f84c9a0ce90ca5500ddc2e80100b23ef3784d133b69870768f1e3bc",
+              "d3dd162e7dee6022826e7fef23cb84f17a948d2761013a09943f165f378197e0",
+              "a8ea1140a739b2aeeb838d7fe2c073cb834bce46db22071022bd181a59422af1",
+              "e326501a0fb15bf19ac135f501b84caa2587d1fb2cad9e034f1756898686dab4",
+              "993692d5540c40614f4da430cf4cea64a7e0e7f950452abae19bf608afdf20a6",
+              "2c5934db000a2838d42cf705453e29d16f4d4bb462fa65e134ce78b4266cefee",
+              "70512a566f33c636ad071d18e82db89f9531a6133be89b7d3f18fc9f7730b078",
+              "c9be192a5acfc3b416dbd3fa800fa63851b3440d4187961978b33cef21aeaaeb",
+              "000473f7168ebda3de054a126352af81b61dd0be462ae9b3c7ccc0bc5cea7986",
+              "6a518d29232d3f68aa5c78df4a8d212f924e03379dc2be0a388b3118779fe583",
+              "88c08e7084d4e0db14fc5fec6c906ff89e68b54df09096d49573b1906dd1ecd2",
+              "14f715228acff7d8bad057e4bf996635d76ab41ae25ca8a3f90196caeb241446",
+              "577ed81e07b62d9c363c505271d1f2a81592a69e1a60a82fbe8fff16e7d3419d",
+              "35b1f11a97dd5c05c87328e2ed4ae5776b84d3ce6cf4cdbc2faa1865dab2e09b",
+              "48f38b671847bfba3810b74d1d815c2bb4cc94392b98e1f59f95e748eb410465",
+              "e9da842ccf4a681226577c26e2becea079080a4b6838171c06bb358db132bc5e",
+              "56c1e23b12e83573440019084b9ce39f8f5ddd9d6de51edaf1f83e020fc648a0",
+              "da6d75e996b0bafad782d87c809269ef5ccfa62c938039790333f0f2b4ecafe3",
+              "a6c1da9559d72563848802ed14a7421515009c2a0ffb85aab74c6e42584c222d",
+              "80a35bcbce326d05dd74ed05560db41a0f9471c4922fc9fe88d0b1a94c3cb1ae",
+              "af2d44e36cc28727e29b0d9aecb4b17534a195faacbf4192ce1483a9bde65edc",
+              "b0e0d35649d6e5405d051580d0c2a7ca5d3eb58f38bd51d0b8b7b98813256ea1",
+              "26c0349af2b5ffebd01d86eff16a0158bb3ceba9ecb04a0c0bd442bc5736328d",
+              "ad5a6b9ca0389c458dde73a456404634eec473cf5833914c7466af41e23b6ea9",
+              "3cce965887d4677069cb9160d7c7c122087a5f434e095a9f0848c3e838bca9f5",
+              "a5d9efae12c9e5913156b5415581678748bdeed25a5767438afadc869d25e0d4",
+              "b34b09d7b4bee3125ea9b27c128c4239c78d3be95d9d5dff73c68e479353db5b",
+              "0bfbbca56718b5bae7e21613a9884ea80db53aa1eca9cacf5a793e52f6a724e7",
+              "7603126f04e9e7cff828aabc060349d6dfbd76e795df7b0e798b3b0914ad13a0",
+              "d29646f2c665ef91c360e24242c634ee9051d4ab01cb8f87265088e47f41d690",
+              "51cfc1a658e63624706a6bb2ed2baa63c588e7ce499bd116a3d5752743fefb54",
+              "7774432c67f3d3688a1a1b21edc0a73d9d47990cc1f132663b0010ff4bbd6e87",
+              "9d85be32b54398a14abe988d98386a38ce2d35fff91caf1be367f7e4b510b054",
+              "fa5a76e86abb26e48af0b312f056d24000bc969835c40b3f98e5ca7e301b5bee",
+              "2a7ab147d9e7c7f5349f5f929a2f955fb03b376d29d02d5a41d5e6da31d7cdcf",
+              "5f16c23f92a10de59efc9a081e0c79458faa3fabb24a1356dbfff7cea8611a3e",
+              "54366ee485b43cea10624d62247a48b12c1ce35c49295491f7fbb6323c68da7b",
+              "ea0786bfe145d8c763684a2fdf2eb878da29c1b6ae5aacd1a428c9ffead4bad8",
+              "c375aad52c292b4d5c4efb02a33e2325a27f27158bb13c048f533a2a9d0837fb",
+              "3d525435cbd88b4f1f97e32e2c6accf7855f4cc576ecbd87ad05a05ddd2d2f79",
+              "201eca94a9e8023d021a2b4a1517c4e46cd01e3be323bc46660c1c6f42aa6abf",
+              "077239b3bedaa850b82204fdd42e5e45fedc3dfc2f6da5aab04d768370e990fa",
+              "bf16b9f012e1a0724f95a0e61a8748be3c9fc3fe3bb5a82bf3efd9b8211591fb",
+              "ae5598ccb3f2f31d2ec967808988a47d6ce4d1cd5e6808d1194ee93c6400039c",
+              "be548c26d0863b812948a16f982e96557319346fad897f67dc7873108203fdce",
+              "a26802ebe8ad4dc076becbc18b32a825cf057ff2059a0742ece86afe6fcb496c",
+              "7f28caeaa484496f85c80580cd88671961149aae2295c8777becb2970455504c",
+              "1da0e30b4b2ad2626a3f069f0f50f81d29b789d41385db26d7c84da3af02cd1c",
+              "eb31fc24f727bc6f25b7a90dc86c127099384398b7182ae52d3fe23950e9ed8c",
+              "a1bf2f3fcac9d1aae94eb7a6dc37be00185e102e504032f4ffa391ddbd4bd353",
+              "ac8fc264c7ec3cf70836e1bb21f9a20174b04ad49731b8797d7d8bb95cb353e2",
+              "2be931f008a9ea62aa35091eb9a5629824e81499ce7a5219101ccd39a02ecdec",
+              "ed35dab84aa4de72e782aef8cead90688d5c664de878207488828ed16902e828",
+              "7b7887d4ad7cab0c53d6f8557bbdf616985f3434ba536a5683f6fba604151d04",
+              "775c2dbf6dd7423bd098b216bd6dcf11104e885e451fa95ae64dc18fb54a34c7",
+              "9f8909b1615aaa0fed38ad27162ccf3437e2eaa59cb0c990261c866f075c4113",
+              "e835e4907c9ff07a3a8281530552eaed97d9dea5b182d24a8db56335bad5213d",
+              "9b57ab06650a137a5962b85ca9ae719e9c3956d68938a6a2425dffe8d152941a",
+              "a7cfae9b12542b293d8265770a10946d422736d6f716af17f7b963603e422c51",
+              "ddea532ef46abb9bfa77acdbd38155d9a92381f777fe4c797967203578aa0966",
+              "6d441e6b75fa0ea1880937d7c94dbd1caaa210915d386dfb5a01ca22fd813d28",
+              "c6117397a54a1c2fda6efe40b1a209c14834f9ecb82136e06174c16644a59657",
+              "779b09c61951818e5afb47c369fe9b5fa7b7f6139f589f14b3042b2ac96809d8",
+              "6f5e7f6ca2f25667d5fe55d7e8ec1b816d6db8b31cb28dff43b4f2f73d70ecdb",
+              "8b4e60160089b6af71e3c555c4bdaa9344b76a5f0dfd1ecc3a6e8c23f0940b2a",
+              "d4ef4bdea69a248f9792211c4d52882ad6262f7223fc1aa9f328abe50412669f",
+              "6e1812f7bf313552bc60b6be5b46bdfd44582775e3cb19cf6a231a903aec508b",
+              "5808df07cedf15451ab0984e9c60b077602de258319d48cf88b0cc4ca7bb57a0",
+              "0a4f38a83abbbab3a039be95862df7848f28513baa1da52a74a9e6a31f63c9b7",
+              "20fcff9826373d50abe813d3cb0272bf7b65617196cd4ac8d4646b8fd3256bea",
+              "5a3c44a6e8c8e02e69caa430f41ec80b94740d099bbcfbf39cf08280fc6e16bb",
+              "7d8a47cda9367ee31ebf58dd226afc583b34a73476ed5ff1b2b3f2460cd4c339",
+              "f5abd5e7e325f16df3e96ff55a19ebf524f40f9ade76003355eb1d68bc084006",
+              "a1644194faac76a1d49fd96b875a3f9026993e9f21f6dbc50dc59aeb5e7dac4b",
+              "bf0ab0362ee39191587921b75ab92bf6da12e377dbfdf4f7a053c1217841bdfc",
+              "60adc526a1bfa8df150c25016d220544671a62820493b66a8467436181b8d224",
+              "51db059a833377666f92f64ae1e926b83da8821876c66949e320b55c1a929ff8",
+              "16bb6ff97999b838a40b66146ff4c39b9c95906f062c6fe1e3077e6e30171a4d",
+              "7cdd37ef4a45afa1b85c87f2a778cf8a7482f7beeee5178856d2f4acfa841135",
+              "49556e972a35c9d592bf64ab37056f6da356b2061c1ce269d9c3af73978756d9",
+              "3ffa8ef36934420b08e4139385400da774f61cabe000557ff025af650f2964bb",
+              "b45e4ac7a790a7c6364cd93e371e548756f621028380c850059954340c0f13dc",
+              "d68070f75341ce070b11a4ecda28d80a85303fa102fb4cb84c3dcbf97863bcc5",
+              "4a8c5194183f2a5b593654a29213c6f705f083ddbbff10a0bb1e7695c66a0f89",
+              "3db36dc3b21dbd0a9037cda21606d37c1a1dd493346e00e36231a252a14446d6",
+              "b3413e09ceecc305187d08007ea86f654a451952807e37b8f2dcd14a8127042a",
+              "011509bb9cde31c0b45c49747ff150abcfa66d283ff986f167bf564bacfded4d",
+              "153794e424eceaba48e28e7f3333ab0c9c7addeda1c5de7835b191f5f25e4e34",
+              "77b6e8cd1e6de9ee22bf0e9d735089ae24134ab955f0975d4febc9ed6b60af38",
+              "2f7aa05b16d870d34feb1faa62bbfb9c5cffd4a52ea094c66657887b7c7046d4",
+              "14e2e6bbcc68650bfd7c1eb374401eb606c7417dfae7bebb4bf86909e2ff524d",
+              "718bab91ba29791a494c31783b64ce1fe3d78bcdd6a6f909588e198fbea3b3cf",
+              "bb91d7bbea783bacd57a92691ebcbb449d9606f2f3bbb77538ec751a8b01d8a9",
+              "58246d040c79c2a75729511f09b09ae709fbfbaa0bad6e72751a586f7b37ec5e",
+              "228d1c80a92641c6ba9c9d1e68146e9bb66f02605135c2603db3ace692cc05f2",
+              "a89bdb4fd54b9488fd6f2685a4dcfa1c106d4ac9f9fb8f8992e557e306184f1a",
+              "cdbd4b98625c4766cbf72f69ce951faf49a13394ea85e7a23188e70a209609be",
+              "98f16b65b8acd4610077edd92dcb090e3d97f427dbb621827096071ed333b7b4",
+              "2345a56d61e052af3265ee0fae47b22f1551ede4eee45bca30ad5fb9fac7a922",
+              "43ce0c3e63de64f032ea7d4ca77c4b40b86d57e1d237f771b21c1f9c8f41eafb",
+              "2e4aa7777ba449071b90c0c13b803ddf6c6f10576eb9806acde6c3d1391db463",
+              "45c64508382f41056bed1a6d95927225791fe8fcd8ee9a9a133968b93c19e39f",
+              "5a999904b2f03263a11bcc077ad179333b431fb9e6e8090f371d975ba188e55e",
+              "f3d04a7f77498acec86efc8d372c4d6eac591d8030f0a867ab856074e4da1fe6",
+              "e0427ca401d68c347ef14f65a94735f76238f59710d99c4097e51da23cbb2a6d",
+              "446734590904c5c44978e4646bbbc629d98236c16e29940b32100c1400aebc88",
+              "4d437d1ac29b1762cc47f8094a05ab73141d03f9ce0256d200fc691c41d1b6e7",
+              "55e65d1fba82a21b0ee52435be890279cf7ae747abba7f448a6547ba2ed9666e",
+              "3e026154767b6a101d3a852946e9eb3ed1c96662490afe9b601469a8459e325b",
+              "de9d1c68ef9df6dd72455f50d1cdffd76e24a501bbbaa3cacc4aedb74b2f743d",
+              "dfcff48fb7ad43940c46430a4cd28d52564ea9b6e40a23ff4324da919a5fb783",
+              "44388ec38ee36177d6804d778ee554b2d063db3b88d7480eca6587ff68a15982",
+              "2f2277898f34a91a365f1a090d72678768c5e420c8350f340cc4b4602cd8a710",
+              "8de4e886b69046c2942e26d8b2f436695ca27060f6a74c797c620502f87887c9",
+              "a267176bdc1779b19fde2e38f5f062478e8cf173582e38a26538512d64d85ecd"
+            ],
+            "emails": []
+          },
+          "ioc_count": 197
+        },
+        {
+          "id": "S1185",
+          "name": "LightSpy",
+          "description": "LightSpy has collected a list of running processes.[8][9]",
+          "cited_references": [
+            8,
+            9
+          ],
+          "iocs": {
+            "ips": [
+              "103.27.109.217",
+              "103.27.109.28",
+              "103.43.17.99",
+              "222.219.183.84",
+              "43.248.136.110"
+            ],
+            "md5": [
+              "2178d673779605ffb9cf7f2fa3ec8e97",
+              "66f0afaef75f871645458f672a21ae4d",
+              "53acd56ca69a04e13e32f7787a021bb5",
+              "6cc277a36e18725c88b6b48324be6497",
+              "59ac7dd41dca19a25a78a242e93a7ded",
+              "4bbd20358202e618843ca23b90906122"
+            ],
+            "sha1": [],
+            "sha256": [
+              "4fd541e0c899260511c5c0ebd5ccaa134078d50d268a35af60e22422673c48ee",
+              "2140684b7ed8b4822cf55a3fb65a322b46f1b173b7a5f09cc355d18383b1a2bb",
+              "9d035cd54e1558119984e7639d5378618a384d34376194e18e44c07625b6f077",
+              "ab2e44005cb63c0c506288b9e63abb254e83b8f3bb1f1349a4cb02a45bdc47f4",
+              "c0d4517e0727e94887d3b8a2c6c69938930995a8bcf37c9dafbd3a86b042417c",
+              "5bdcd83c8561255764f91fda531e8cbdda808600eb75758e44e66df3d1ae1311",
+              "585ddcf1caf2d0a0df98cf3c85e6aa16a54a9b307372d08385e3710fceb6c3ee",
+              "646f57d27fa1b3f6cc57fa0c0f1bc4bf9f92c3991e6da2a50a23b09c77f5d8d4",
+              "9ba7ece4355dddc5191df82b8da156ad21273ad8f0ecaedbf56daaf646f69831",
+              "7802b373a8c26211d0c2624910a414555fbc509d46ab9fb8aad5f2686d98dd8e",
+              "31466e06d8bea3f2b567be103a630fe2b2249c3818efd45de37f8c3bbe248984",
+              "98dc1fb1773277bbea2bdeaf88b1ece101b5b0e7aec2857017268001a6996e9f",
+              "02dd4603043cca0f5c641b98446ecb52eaca0f354ad7241d565722eaaa0710f4",
+              "9dbb13077a6e72fc191b8ebfb4ecf04007e98ffa0792b3fcf5971dbc30137257",
+              "9cf003a978eac7a68e1f6762df61aa22f68280c0df91042a249b501e75ff1d92",
+              "22490eb6347283328220f33df497e67148253e29175d97446f4fdc7b7d5caef8",
+              "93d5438f2403bca4efac38b879d9557508c2490d8a905e44ded3adcecc278628",
+              "57bd2d8ecd457fe4f14178d2401960db720d1e2590d283fd6026ce1373355ccc",
+              "ddd950ddceff147922cef44f781c2c4b77b6e803613f83761ee6d5e2bb1450b7",
+              "c3acb5e1ea8965a1202f932518c052bfac77bfbc5b64a01a5538e51174f97c36",
+              "165931a104f1d047e6afcc72adfece7841e5564d787c1b226c18ef0fb738883b",
+              "9e4e2c92037f43441376685af7f30c6df602ed9706715073e696a6a178a4b5d7",
+              "0e50423f5901dd214a049d362d05635c9dba425a630c2068dde5ed80d669da84",
+              "040e8f236cd6e2e5d5a051d7cbb499df1fab371feee9ec78e1eb60f3ccdcc51c",
+              "978218c1f6e043c80868d2da3e0365d0e4dcc74b8e4567a69081d2f313951d8f",
+              "a3fcaf7b16ea46100c1cadbbf770492de07633afb4720c78fd1981627aa9f3c6",
+              "8e3730a06ef97a3481df55e8e9043ad97899834d42970ed9feffad220723b7b3",
+              "fe0f16851e01bdd70edbc14da4ecef5baa7119a57b580b7ea6ba8800af59546a",
+              "8383ee925a2eb5d709e4146c1bc492257e5ccb4d1801dd5a734ca69f269def64",
+              "15528f109da5ffd687e41eb1a193ff28711bc6054a538b7ba58eef3fbaf10b09",
+              "1218ea3d7e16af38f3aec50a3011f69df51b1347145dcb74b67927a3af971ae1",
+              "6a5d7e2c950960d9a541ff27e9c74185d27564f879d42f261f70f8f7cb70b5ce",
+              "db66cd7f1a84d29977af4c9eecc36c84e42903766401a2760ea4321b71ba92ff",
+              "e3fc4fa2903e5f1039145913d9054a0f6ccb76afa07add3a00f71f7433b740ab",
+              "1339966b7e8d291af077f89ae566c613604f642c69a1b0e64a17f56aee1ff970",
+              "36f72df74306363676488ef2f6842c653fd565b7a50ad6867ceb0b95cab40411",
+              "1662207a892ed36af2012870aaaf884985a0ebe0e92be60c5d9c84ffe78e8cba",
+              "dd08c6f797f068a267f997895651dadf9dda7e0fc5f7cb66302934a7269839af",
+              "3a9460ed21ec66e32d912df891fef4c96a9124a4cb276531b2fc4dc17a1bcc3f",
+              "55f1e618ad53489a2cab0744381d92a5d97c3e0355a9a912eb616c37b9b914d9",
+              "b8f355887534dc9cebf7035968bef8840190310c043fd2a8b156050a798a65a6",
+              "f0fc2c418e012e034a170964c0d68fee2c0efe424a90b0f4c4cd5e13d1e36824",
+              "b7dd27414ba4afddaf946e4ab9d8d775a511f3ad99933bde19456216477f3716",
+              "942b80ada65ae0a9f4f3c9a0f5ee91833c9c3217afee228a81c0d9d75e9e755c",
+              "4aada58332ee97163bbd04754d85fb08df67fc6c1bfade8f041550a2a7c69128",
+              "6ee4590714ce28e2f1730aa454fff993c669c3bb2ff487768abe13687946241c",
+              "ca3254c5eada6456085d83c8360d043f21e7fb25ff5ac5296b3fd090fe788f02",
+              "2fd90d6feeedfe9dcd3c1f386030a46d6a8cc9e2e19db6fb67cca5a85cf51064",
+              "dd6297282a98ca461dc836fc85b4ad42430aef98f5b643dcc5fc7fc75606b40f",
+              "2cede95138f60dfaee4aa3538962ca2ab7dada376dd3977d56e0e6e208001a73",
+              "8e4d656e2952b961d79301764b2e630d07a5bcba0a43bba3e7e4f078b2525600",
+              "8b686507065623248f8292524195c39d4ae94e2a7a1315bb9d8a22178a5b1942",
+              "89ff38bd4a8c2773447eacd6c3fe82a92e02aa68b7efae8aae42b1b9f01a4807",
+              "0ed3f82059f6aa098bfbcc8c2cc5c858e1e2db29920ac67713f9f31d4de739dc",
+              "9db4584225eaaaf7b983683351519912fd56cc51ce93b8b08d463fd2ac9fadf2",
+              "d9c147b65499ac7ca4d7ab8cab5367092f4ea5158a10da82e96ac8b732320ad2",
+              "7fe822ef8e51efece5c0c6540aeeb454985ab91518aad12c6bf24c025a0350fe",
+              "63c5582cb496a8494fd5e6146c7ad32abc15ef133553aa9e71145518c8101291",
+              "0da53982d0be92399a077f6eae9fa332e8b736ff16425b4343eefb5e8d2869d4",
+              "bd2a6d543564963960faafd83b1fbe12b238b38e797be35596a38cc560d029b7",
+              "dc9aa56c3e2237b756233ef4547cd64e7aa6c547a7ca13833b73e774e79a6d6d",
+              "6da8cdf5c3327ab57ff8f454aafa764e83942fdfa2e3b166781e08f18cc931dd",
+              "e4e2eccc3a545a3c925fe4f54cb1f9c7d6259098c01659781900876543a89eba",
+              "27d982e7d5dddebf3c6a6568f902b7da7bb72f5cda411d61020077db4a3fcbeb",
+              "9086ff8136674efcbbd7afb5f816904e1f0094a44315b69268ecb977a16370e6",
+              "5e46d2905fc4f3f8971c7b24da970766410e2cfac00a733709829e80c69c2613",
+              "152a7b8c6a203f4e0d38b7a82257f186f03dd8a1182b614c6bb5630a9342c37d",
+              "dd0f33e40d7f2af5d993286ae4d13948c4aab92b26963a37f650160427fc78a6",
+              "562ae257506a25de48019cb13947090d164181ba4e107ea19a0ab8274ad696df",
+              "aa81f6dc28086656a6e69c7a696e6fedf6e35b242dc072ee7960449c806af7ae",
+              "bdfb0e52ebb6f79d37736fab0150cfb96e2965d62c242adc830b6aab7b1d37db",
+              "3078a4d36bb1eaad82f54e8e93be89eaa5cd5d25c709605edbf29b60c293d848",
+              "a236291133f6ba262d5531bfa7840f07489a948c3dcf18865f2a0612f4890064",
+              "798c1bb247eb2bb61d2c4c9a946e067748dad20659c6d9321a352956ace79748",
+              "604aaee47b82b873fd7c0645813fc587948bdd86a4efd6b7761a7b46f0f1a262",
+              "9c86203004ed0a519d8dcc674fd0e4b1b736289ea5f33e37b4dddd111767fd37",
+              "347a82e5ab252da7a17ab5b9ab1f9cfaeb383cd2fdd1ae551569da9acd952633",
+              "1f77953f4ced82c4a5df3e7a85643054ef4bc5fe9dd13f87a9f042c5986b3169",
+              "2af751cc194213a40aa8b1cd6f589da260cea81c0509bd694ae28dfca87cd160",
+              "2689e08a103682095ef8eba016f28909199cb4365b84c815183be64686a11084",
+              "0b3e632e8d0f6ae556f9c76b7b4f4d1e63cabdcb98f58770150122d63457abf1",
+              "165d5292aab6128321fadfb0b9c5b8111eb1bf0ec958d7ca82c03319dc9d9db3",
+              "5051bb42d4afaa4617fd4e8b25554bb84418dce29f3ae598bf9be7251a66e227",
+              "9a8103f28152ba0e82a7775fcd83e05cf0c3e301fae031091e8a326047984b74",
+              "26644ef5c8118d88b98648058ea5e9561b3bef983b78e6d91964cb392c12d273",
+              "6d22cb1bc700b00ea23041566de48d6e13ac7cf9f0680c8d3148cd10fa2c2c77",
+              "3cf03ce0ed2b9840d8d9ed467d105df177dac2818101964c97ba9a281a180558",
+              "0682f6855b5c046f65e021bd9834d22314a7797a6a8c621ebc203bf2520080e0",
+              "32f2348a5cd8de57f3b1c6b68f4b95c4e1c9d2b55f257bd0c2deca7f81ad1c4c",
+              "90ac267222e38ce06724527fb780816db57bef12b939d37d6d827b826fa909d7",
+              "c94e28acf97eb774da50d4fbd17f2d9dc5f390b193fbf417750c68ed77ffbf46",
+              "78bf7dd28083c1d2b0b1367729465b313a6cab58c8548db4ec20d753621e82ec",
+              "5777d14d3de3311a198f43006f515362a6d034b3937f7065090cd682687e807a",
+              "3c3aca2a6d4a4f7210c869affe55e05b55c110d53fc3fb9d46cb2847fb115238",
+              "6ad214703eed1105fe282a8b5e961205e735c1ed7d2bd3a624032a7d1063621a",
+              "a4fafd63213a40447841e853f341ca3a0afd08adfcfb630c8f34b5fabfac0462",
+              "dee36d6a25dfa2c8e8a22e99138a650cddee0089a006c703b85b253153f9b22c",
+              "f31b9ca07b9d70aee742d92e2b8f7c9ea6033beff6b85a64900cfd7b8878c3a0",
+              "0d23ab0ad7dc6f7ead847d92631349a387b6b365057ecae3038dda4763448d9e",
+              "c4e5dc5f301a5be652b4cf491c7337dd0d15f4b09982e5a361d06dccba95a32d",
+              "02f36b26b73cd4fe632e45fc1d668b57045068e167d737f9befa652046880561",
+              "c5d84c20a379320bd06ab09ed84c5cd2003cbb0e518f561853fc0c9f9970d49a",
+              "4163f6a184b0f1f23db81d2c3ab5e4ef305eb1967905efca01eacd51e4fbf55d",
+              "5cdcb1cacb27c539494e02aba7e264e0959741184215c69da66a11a5815c5025",
+              "0f651fcf352fbf929e639a825145b68ece8cfcd09359fe8fe017b07e1e0dcfca",
+              "690b7c2017de6dacfeed4f6ec70403ba7fa10cc457eb996ed4cac1b4d4ac27cf",
+              "af776575806413078163d239194942e3a8c11e1aec2721e429f31c57cd2daf26",
+              "c380de365c6a91adc5db9642eb63a305fbc1bd01d2a0037f7511d48694a1e079",
+              "6d6301a1221283beb09cca91d2430f3ca979b540db37b129a26c646dcafd9745"
+            ],
+            "emails": [
+              "screenshot2024-07-22@14.14.35",
+              "screenshot2024-07-26@15.13.28",
+              "screenshot2024-07-23@16.10.59",
+              "screenshot2024-07-23@16.15.03",
+              "screenshot2024-07-18@10.13.19",
+              "screenshot2024-07-22@14.36.08",
+              "screenshot2024-07-10@16.53.55",
+              "screenshot2024-07-25@10.48.12",
+              "screenshot2024-07-17@13.33.40",
+              "screenshot2024-07-26@15.13.50",
+              "screenshot2024-07-23@16.19.49",
+              "screenshot2024-07-23@12.28.38",
+              "screenshot2024-07-30@11.37.13",
+              "screenshot2024-07-17@18.00.56",
+              "screenshot2024-07-26@15.14.11",
+              "screenshot2024-07-22@13.49.11",
+              "screenshot2024-07-23@16.29.58",
+              "screenshot2024-07-24@18.04.08",
+              "screenshot2024-07-29@14.06.32",
+              "screenshot2024-07-22@15.29.35",
+              "screenshot2024-07-22@13.30.20"
+            ]
+          },
+          "ioc_count": 141
+        },
+        {
+          "id": "C0054",
+          "name": "Operation Triangulation",
+          "description": "During Operation Triangulation, the threat actors have obtained a list of processes.[10]",
+          "cited_references": [
+            10
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0411",
+          "name": "Rotexy",
+          "description": "Rotexy collects information about running processes.[11]",
+          "cited_references": [
+            11
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1055",
+          "name": "SharkBot",
+          "description": "SharkBot can use Accessibility Services to detect which process is in the foreground.[12]",
+          "cited_references": [
+            12
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1216",
+          "name": "TriangleDB",
+          "description": "TriangleDB has collected a list of running processes.[10]",
+          "cited_references": [
+            10
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0489",
+          "name": "WolfRAT",
+          "description": "WolfRAT uses dumpsys to determine if certain applications are running.[13]",
+          "cited_references": [
+            13
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0311",
+          "name": "YiSpecter",
+          "description": "YiSpecter has collected information about running processes.[14]",
+          "cited_references": [
+            14
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        }
+      ]
+    },
+    {
+      "technique_id": "T1655.001",
+      "technique_name": "Match Legitimate Name or Location",
+      "technique_url": "https://attack.mitre.org/techniques/T1655/001/",
+      "matrix": "Mobile",
+      "procedure_examples": [
+        {
+          "id": "S0440",
+          "name": "Agent Smith",
+          "description": "Agent Smith can impersonate any popular application on an infected device, and the core malware disguises itself as a legitimate Google application. Agent Smith's dropper is a weaponized legitimate Feng Shui Bundle.[1]",
+          "cited_references": [
+            1
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "66b302100c62bb9deebc50ef120f3fa1"
+            ],
+            "sha1": [],
+            "sha256": [
+              "1c54b0decc5bd0c74ae80b366a865112c10a790d71d437b6657dc1ac5cf80346"
+            ],
+            "emails": []
+          },
+          "ioc_count": 2
+        },
+        {
+          "id": "S0525",
+          "name": "Android/AdDisplay.Ashas",
+          "description": "Android/AdDisplay.Ashas has mimicked Facebook and Google icons on the \"Recent apps\" screen to avoid discovery and uses the com.google.xxx package name to avoid detection.[2]",
+          "cited_references": [
+            2
+          ],
+          "iocs": {
+            "ips": [
+              "35.198.197.119",
+              "4.4.8.7",
+              "210.10.7.0",
+              "23.59.80.172"
+            ],
+            "md5": [],
+            "sha1": [
+              "32E476EA431C6F0995C75ACC5980BDBEF07C8F7F",
+              "32353fae3082eaeedd6c56bb90836c89893dc42c",
+              "86d48c25d24842bac634c2bd75dbf721bcf4e2ea",
+              "1f54e35729a5409628511b9bf6503863e9353ec9",
+              "f46ef932a5f8e946a274961d5bdd789194bd2a7d",
+              "43fea80444befe79b55e1f05d980261318472dff",
+              "4715bd777d0e76ca954685eb32dc4d16e609824f",
+              "741a95c34d3ad817582d27783551b5c85c4c605b",
+              "31088dc35a864158205e89403e1fb46ef6c2c3cd",
+              "7a8640d4a766c3e4c4707f038c12f30ad7e21876",
+              "1630b926c1732ca0bb2f1150ad491e19030bcbf2",
+              "e97133aaf7d4bf90f93fefb405cb71a287790839",
+              "a24529933f57aa46ee5a9fd3c3f7234a1642fe17",
+              "3095f0f99300c04f5ba877f87ab86636129769b1",
+              "8d5ef663c32c1dbcdd5cd7af14674a02fed30467",
+              "237f9bfe204e857abb51db15d6092d350ad3eb01",
+              "a8e02fbd37d0787ee28d444272d72b894041003a",
+              "6A57D380CDDCD4726ED2CF0E98156BA404112A53",
+              "8421f9f25dd30766f864490c26766d381b89dbee",
+              "e7da1b95e5ddfd2ac71587ad3f95b2bb5c0f365d",
+              "0913a34436d1a7fcd9b6599fba64102352ef2a4a",
+              "ba29f0b4ad14b3d77956ae70d812eae6ac761bee",
+              "adbb603195c1cc33f8317ba9f05ae9b74759e75b",
+              "6e93a24fb64d2f6db2095bb17afa12c34b2c8452",
+              "1382c2990bdce7d0aa081336214b78a06fceef62",
+              "c1c958afa12a4fceb595539c6d208e6b103415d7",
+              "413ce03236d3604c6c15fc8d1ec3c9887633396c",
+              "2b84fb67519487d676844e5744d8d3d1c935c4b7",
+              "6E93A24FB64D2F6DB2095BB17AFA12C34B2C8452",
+              "61E2C86199B2D94ABF2F7508300E3DB44AE1C6F1",
+              "035624f9ac5f76cc38707f796457a34ec2a97946",
+              "188ca2d47e1fe777c6e9223e6f0f487cb5e98f2d",
+              "ddf1f864325b76bc7c0a7cfa452562fe0fd41351",
+              "3bb546880d93e9743ac99ad4295ccaf982920260",
+              "7bc079b1d01686d974888aa5398d6de54fd9d116",
+              "ba5a4220d30579195a83ddc4c0897eec9df59cb7",
+              "3a14407c3a8ef54f9cba8f61a271ab94013340f8",
+              "8ed42a6bcb14396563bb2475528d708c368da316",
+              "c72e92e675afceca23bbe77008d921195114700c",
+              "b084a07fdfd1db25354ad3afea6fa7af497fb7dc",
+              "5205a5d78b58a178c389cd1a7b6651fe5eb7eb09",
+              "5ce9f25dc32ac8b00b9abc3754202e96ef7d66d9",
+              "502a1d6ab73d0aaa4d7821d6568833028b6595ec"
+            ],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 47
+        },
+        {
+          "id": "S1214",
+          "name": "Android/SpyAgent",
+          "description": "Android/SpyAgent has used the official icon of the Korean police application and  the package name \"kpo,\" which contain references related to the Korean police.[3]",
+          "cited_references": [
+            3
+          ],
+          "iocs": {
+            "ips": [
+              "210.10.5.0",
+              "23.44.214.22",
+              "115.72.123.19"
+            ],
+            "md5": [
+              "c117a6a508e14a879398dd6f37ed54a3",
+              "b39f964a2f305bf3942c59193b875894",
+              "e094bc4cd9e86f4391793f454c9483d4",
+              "8a0bdfc7559f657e5edc2a931b31d663",
+              "3faeb77b9f5d1d17a689faad49b7c9d5",
+              "10faaf528e636a046163bdb6753031b2"
+            ],
+            "sha1": [],
+            "sha256": [],
+            "emails": [
+              "cleanshot-2025-07-14@22.04.06-300x199.jpg"
+            ]
+          },
+          "ioc_count": 10
+        },
+        {
+          "id": "S0524",
+          "name": "AndroidOS/MalLocker.B",
+          "description": "AndroidOS/MalLocker.B has masqueraded as popular apps, cracked games, and video players. [4]",
+          "cited_references": [
+            4
+          ],
+          "iocs": {
+            "ips": [
+              "3.6.1.8",
+              "2.2.2.6"
+            ],
+            "md5": [
+              "827d7f22f1f23baabd1a5542e32d8586",
+              "cb68b8f590184975aa5eb4ed576fb074",
+              "6ad403cc8112a25ec7372825986e95fe"
+            ],
+            "sha1": [],
+            "sha256": [
+              "dee7cf362ab178df7a6d87b086e9097c3e92df42f710d6cb04c29dc1e6297995",
+              "fdb9e30aa6d33a0162f97c082a5d7c9a8acfd5b1a1288089430dfb72c73d0558",
+              "769e77d11a15d4339df81d40fffd0757e0e3191774e71979f28f81be46169e6e",
+              "dc0c8d1083dd0fa552c08375626f51b19731f474f914fdbb3e2b131449c5f8a9",
+              "75886b6ae8ce2bb64a2e8f040cf0de1d14f5287f8b5446104a0c56d73b415014",
+              "80598e352d59a952a356af5860f069474c4e7f0b6c2aec60568f93a210426046",
+              "e7bdf2e234084ee4b5606ef03d20b27b0240e3fbeac1394144b3d01f55c96853",
+              "5dff22e663fcd92e881ee055761973a0dd490b6c9458e0aea107814edcd3279f"
+            ],
+            "emails": [
+              "js@2.9.0.js"
+            ]
+          },
+          "ioc_count": 14
+        },
+        {
+          "id": "S0292",
+          "name": "AndroRAT",
+          "description": "AndroRAT masquerades as legitimate applications.[5][6]",
+          "cited_references": [
+            5,
+            6
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "04af49205c230736b4363fbb1ba887c3",
+              "ad57ff1546b4e3e493a0d16eb09e3ad9"
+            ],
+            "sha1": [
+              "37e59c1b32684cedb341584387ab75990749bde7",
+              "1a2ec73fa90d800056516a8bdb0cc4da76f82ade",
+              "0172526faf5d0c72122febd2fb96e2a01ef0eff8",
+              "c77b8de689caee312a29d30094be72b18eca778d",
+              "0116b053d8ed6d864f83351f306876c47ad1e227",
+              "fa8c800224786bab5a436b46acd2c223edda230e",
+              "2b873878b4cfbe0aeab32aff8890b2e6ceed1804",
+              "3ab4ce4b3a44c96d6c454efcece774b33335dda2",
+              "ff73d3c649703f11d095bb92c956fe52c1bf5589",
+              "7d47ae3114f08ecf7fb473b7f5571d70cf2556da",
+              "e7e0ba30878de73597a51637f52e20dc94ae671d",
+              "23b28275887c7757fa1d024df3bd7484753bba37",
+              "f898794563fa2ae31218e0bb8670e08b246979c9",
+              "e57c88b302d39f4b1da33c6b781557fed5b8cece",
+              "6caae6853d88fc35cc150e1793fef5420ff311c6",
+              "c3a39dc22991fcf2455b8b6b479eda3009d6d0fd",
+              "93e98e9c4cf7964ea4e7a559cdd2720afb26f7f7",
+              "4be6e7e7fb651c51181949cc1a2d20f61708371a",
+              "d7a770233848f42c5e1d5f4b88472f7cb12d5f3d",
+              "c75b46b50b78e25e09485556acd2e9862dce3890",
+              "998d401edba7a9509546511981f8cd4bff5bc098",
+              "21ef1f7df01a568014a92c1f8b41c33d7b62cb40",
+              "42cdfe465ed996c546c215a8e994a82fea7dc24c",
+              "137a7dc1c33dc04e4f00714c074f35c520f7bb97",
+              "c0fcf4fcfd024467aed379b07166f2f7c86c3200",
+              "ddf5bb366c810e4d524833dcd219599380c86e7a",
+              "1990fa48702c52688ce6da05b714a1b3e634db76",
+              "52485ae219d64daad6380abdc5f48678d2fbdb54",
+              "72fa5250069639b6ac4f3477b85f59a24c603723"
+            ],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 31
+        },
+        {
+          "id": "S0422",
+          "name": "Anubis",
+          "description": "Anubis has requested accessibility service privileges while masquerading as \"Google Play Protect\" and has disguised additional malicious application installs as legitimate system updates.[7][8]",
+          "cited_references": [
+            7,
+            8
+          ],
+          "iocs": {
+            "ips": [
+              "47.254.26.2"
+            ],
+            "md5": [
+              "47ce60d92d94610907e7a2cbd6fbca69",
+              "c027ec0f9855529877bc0d57453c5e86",
+              "73d48bc3ed70be81f869353a9360ab96",
+              "f65891607efbe75b84a8031849cec6c7",
+              "3a8bb3715b6ad0027e9f614f738e2a38",
+              "d293dc32a1d8a6dd7222891cf6d6a4d6",
+              "899004cc02c33efc1f6694b1aee587fd",
+              "e86e6ef1cd6d0156930c56b6a30ba17f",
+              "266b51614845732a9f8e3939280e2834"
+            ],
+            "sha1": [
+              "7e025e21d445be9b6b12a9181ada4bab3db5819c",
+              "b012eb5538ad1d56c5bdf9fe9562791a163dffa4",
+              "e29c814c2527ebbac11398877beea2bc75b58ffd",
+              "bc87c9fffcdac4eea1b84c62842ce1138fd90ed6",
+              "16fc9bc96f58ba35a04ade2d961b0108d135caa5"
+            ],
+            "sha256": [
+              "c38c675a4342052a18e969e839cce797fef842b9d53032882966a3731ced0a70"
+            ],
+            "emails": [
+              "tm_research@trendmicro.com"
+            ]
+          },
+          "ioc_count": 17
+        },
+        {
+          "id": "G1028",
+          "name": "APT-C-23",
+          "description": "APT-C-23 has masqueraded malware as legitimate applications.[9][10][11]",
+          "cited_references": [
+            9,
+            10,
+            11
+          ],
+          "iocs": {
+            "ips": [
+              "1.1.69.72"
+            ],
+            "md5": [
+              "754947bab144582e3a36b05aa3a45170",
+              "CE77828A466C2513F660017CFCB6BA13"
+            ],
+            "sha1": [
+              "56f321518401528278e0e79fac8c12a57d9fa545",
+              "1c89cea8953f5f72339b14716cef2bd11c7ecf9a",
+              "6f251160c9b08f56681ea9256f8ecf3c3bcc66f8",
+              "9e1399fede12ce876cdb7c6fdc2742c75b1add9a",
+              "344f1a9dc7f8abd88d1c94f4323646829d80c555",
+              "91c12c134d4943654af5d6c23043e9962cff83c2",
+              "9e78e0647e56374cf9f429dc3ce412171d0b999e",
+              "78dd3c98a2074a8d7b5d74030a170f5a1b0b57d4",
+              "ece521e38c5e9cbea53503eaef1a6ddd204583fa",
+              "e79849c9d3dc87ff6820c3f08ab90e6aeb9cc216"
+            ],
+            "sha256": [],
+            "emails": [
+              "name@email.com"
+            ]
+          },
+          "ioc_count": 14
+        },
+        {
+          "id": "S0540",
+          "name": "Asacub",
+          "description": "Asacub has masqueraded as a client of popular free ads services.[12]",
+          "cited_references": [
+            12
+          ],
+          "iocs": {
+            "ips": [
+              "5.45.73.24",
+              "155.133.82.181",
+              "195.22.126.80",
+              "155.133.82.240",
+              "185.234.218.59",
+              "185.174.173.31",
+              "195.22.126.81",
+              "188.166.156.110",
+              "155.133.82.244",
+              "195.22.126.160",
+              "195.22.126.82",
+              "195.22.126.163",
+              "195.22.126.83",
+              "5.45.74.130"
+            ],
+            "md5": [
+              "ed1f9e435dc885292eab65620c51f3fb",
+              "0603a78f785ae7a5f48c40038151ca0a"
+            ],
+            "sha1": [],
+            "sha256": [
+              "d791e0ce494104e2ae0092bb4adc398ce740fef28fa2280840ae7f61d4734514",
+              "38dcec47e2f4471b032a8872ca695044ddf0c61b9e8d37274147158f689d65b9",
+              "c0cfd462ab21f6798e962515ac0c15a92036edd3e2e63639263bf2fd2a10c184",
+              "3aedbe7057130cf359b9b57fa533c2b85bab9612c34697585497734530e7457d",
+              "27cea60e23b0f62b4b131da29fdda916bc4539c34bb142fb6d3f8bb82380fe4c",
+              "f3ae6762df3f2c56b3fe598a9e3ff96ddf878c553be95bacbd192bd14debd637",
+              "eabc604fe6b5943187c12b8635755c303c450f718cc0c8e561df22a27264f101",
+              "31edacd064debdae892ab0bc788091c58a03808997e11b6c46a6a5de493ed25d",
+              "87ffec0fe0e7a83e6433694d7f24cfde2f70fc45800aa2acb8e816ceba428951",
+              "158c7688877853ffedb572ccaa8aa9eff47fa379338151f486e46d8983ce1b67",
+              "df61a75b7cfa128d4912e5cb648cfc504a8e7b25f6c83ed19194905fef8624c8"
+            ],
+            "emails": []
+          },
+          "ioc_count": 27
+        },
+        {
+          "id": "S1079",
+          "name": "BOULDSPY",
+          "description": "BOULDSPY has been installed using the package name com.android.callservice, pretending to be an Android system service.[13]",
+          "cited_references": [
+            13
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "G0097",
+          "name": "Bouncing Golf",
+          "description": "Bouncing Golf distributed malware as repackaged legitimate applications, with the malicious code in the com.golf package.[14]",
+          "cited_references": [
+            14
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1094",
+          "name": "BRATA",
+          "description": "BRATA has masqueraded as legitimate WhatsApp updates and app security scanners.[15][16]",
+          "cited_references": [
+            15,
+            16
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "C0033",
+          "name": "C0033",
+          "description": "During C0033, PROMETHIUM used StrongPity on a compromised website to distribute a malicious version of a legitimate application.[17]",
+          "cited_references": [
+            17
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0529",
+          "name": "CarbonSteal",
+          "description": "CarbonSteal has impersonated several apps, including official Google apps, chat apps, VPN apps, and popular games.[18]",
+          "cited_references": [
+            18
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0480",
+          "name": "Cerberus",
+          "description": "Cerberus has pretended to be an Adobe Flash Player installer.[19]",
+          "cited_references": [
+            19
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1083",
+          "name": "Chameleon",
+          "description": "Chameleon has disguised itself as legitimate applications, such as a cryptocurrency application called \u2018CoinSpot,\u2019 the IKO banking application in Poland, and an application used by the Australian Taxation Office (ATO). It has also used familiar icons, such as the Chrome and Bitcoin logos.[20][21]",
+          "cited_references": [
+            20,
+            21
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0555",
+          "name": "CHEMISTGAMES",
+          "description": "CHEMISTGAMES has masqueraded as popular South Korean applications.[22]",
+          "cited_references": [
+            22
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1243",
+          "name": "DCHSpy",
+          "description": "DCHSpy has masqueraded as legitimate applications, such as VPN and banking applications.[23]",
+          "cited_references": [
+            23
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0301",
+          "name": "Dendroid",
+          "description": "Dendroid can be bound to legitimate applications prior to installation on devices.[24]",
+          "cited_references": [
+            24
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0550",
+          "name": "DoubleAgent",
+          "description": "DoubleAgent has been embedded into trojanized versions of applications such as Voxer, TalkBox, and Amaq News.[18]",
+          "cited_references": [
+            18
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0320",
+          "name": "DroidJack",
+          "description": "DroidJack included code from the legitimate Pokemon GO app in order to appear identical to the user, but it also included additional malicious code.[25]",
+          "cited_references": [
+            25
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0478",
+          "name": "EventBot",
+          "description": "EventBot has used icons from popular applications.[26]",
+          "cited_references": [
+            26
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0522",
+          "name": "Exobot",
+          "description": "Exobot has used names like WhatsApp and Netflix.[27]",
+          "cited_references": [
+            27
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1080",
+          "name": "Fakecalls",
+          "description": "Fakecalls has masqueraded as popular Korean banking apps.[28]",
+          "cited_references": [
+            28
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0509",
+          "name": "FakeSpy",
+          "description": "FakeSpy masquerades as local postal service applications.[29]",
+          "cited_references": [
+            29
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0577",
+          "name": "FrozenCell",
+          "description": "FrozenCell has masqueraded as fake updates to chat applications such as Facebook, WhatsApp, Messenger, LINE, and LoveChat, as well as apps targeting Middle Eastern demographics.[30]",
+          "cited_references": [
+            30
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0423",
+          "name": "Ginp",
+          "description": "Ginp has masqueraded as \"Adobe Flash Player\" and \"Google Play Verificator\".[31]",
+          "cited_references": [
+            31
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1231",
+          "name": "GodFather",
+          "description": "GodFather has imitated Google Play Protect, a security application pre-installed on all Android devices, and its functionalities, such as scanning the device and requesting for the accessibility service.[32]",
+          "cited_references": [
+            32
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0551",
+          "name": "GoldenEagle",
+          "description": "GoldenEagle has inserted trojan functionality into legitimate apps, including popular apps within the Uyghur community, VPNs, instant messaging apps, social networking, games, adult media, and Google searching.[18]",
+          "cited_references": [
+            18
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0536",
+          "name": "GPlayed",
+          "description": "GPlayed has used the Play Store icon as well as the name \"Google Play Marketplace\".[33]",
+          "cited_references": [
+            33
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0544",
+          "name": "HenBox",
+          "description": "HenBox has masqueraded as VPN and Android system apps.[34]",
+          "cited_references": [
+            34
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1077",
+          "name": "Hornbill",
+          "description": "Hornbill has impersonated chat applications such as Fruit Chat, Cucu Chat, and Kako Chat.[35]",
+          "cited_references": [
+            35
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0485",
+          "name": "Mandrake",
+          "description": "Mandrake can mimic an app called \"Storage Settings\" if it cannot hide its icon.[36]",
+          "cited_references": [
+            36
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "G1019",
+          "name": "MoustachedBouncer",
+          "description": "MoustachedBouncer has used legitimate looking filenames for malicious executables including MicrosoftUpdate845255.exe.[37]",
+          "cited_references": [
+            37
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1126",
+          "name": "Phenakite",
+          "description": "Phenakite can masquerade as the chat application \"Magic Smile.\"[38]",
+          "cited_references": [
+            38
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0539",
+          "name": "Red Alert 2.0",
+          "description": "Red Alert 2.0 has masqueraded as legitimate media player, social media, and VPN applications.[39]",
+          "cited_references": [
+            39
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0549",
+          "name": "SilkBean",
+          "description": "SilkBean has been incorporated into trojanized applications, including Uyghur/Arabic focused keyboards, alphabets, and plugins, as well as official-looking Google applications.[18]",
+          "cited_references": [
+            18
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0419",
+          "name": "SimBad",
+          "description": "SimBad was embedded into legitimate applications.[40]",
+          "cited_references": [
+            40
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1195",
+          "name": "SpyC23",
+          "description": "SpyC23 has masqueraded as legitimate messaging applications.[9][10][11][41][42][43]",
+          "cited_references": [
+            9,
+            10,
+            11,
+            41,
+            42,
+            43
+          ],
+          "iocs": {
+            "ips": [
+              "1.1.69.72"
+            ],
+            "md5": [
+              "754947bab144582e3a36b05aa3a45170",
+              "CE77828A466C2513F660017CFCB6BA13"
+            ],
+            "sha1": [
+              "56f321518401528278e0e79fac8c12a57d9fa545",
+              "1c89cea8953f5f72339b14716cef2bd11c7ecf9a",
+              "6f251160c9b08f56681ea9256f8ecf3c3bcc66f8",
+              "9e1399fede12ce876cdb7c6fdc2742c75b1add9a",
+              "344f1a9dc7f8abd88d1c94f4323646829d80c555",
+              "91c12c134d4943654af5d6c23043e9962cff83c2",
+              "9e78e0647e56374cf9f429dc3ce412171d0b999e",
+              "78dd3c98a2074a8d7b5d74030a170f5a1b0b57d4",
+              "ece521e38c5e9cbea53503eaef1a6ddd204583fa",
+              "e79849c9d3dc87ff6820c3f08ab90e6aeb9cc216"
+            ],
+            "sha256": [],
+            "emails": [
+              "name@email.com"
+            ]
+          },
+          "ioc_count": 14
+        },
+        {
+          "id": "S0558",
+          "name": "Tiktok Pro",
+          "description": "Tiktok Pro has masqueraded as TikTok.[44]",
+          "cited_references": [
+            44
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0418",
+          "name": "ViceLeaker",
+          "description": "ViceLeaker was embedded into legitimate applications using Smali injection.[45]",
+          "cited_references": [
+            45
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0506",
+          "name": "ViperRAT",
+          "description": "ViperRAT\u2019s second stage has masqueraded as \"System Updates\", \"Viber Update\", and \"WhatsApp Update\".[46]",
+          "cited_references": [
+            46
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0489",
+          "name": "WolfRAT",
+          "description": "WolfRAT has masqueraded as \"Google service\", \"GooglePlay\", and \"Flash update\".[47]",
+          "cited_references": [
+            47
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0314",
+          "name": "X-Agent for Android",
+          "description": "X-Agent for Android was placed in a repackaged version of an application used by Ukrainian artillery forces.[48]",
+          "cited_references": [
+            48
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0318",
+          "name": "XLoader for Android",
+          "description": "XLoader for Android has masqueraded as an Android security application.[49]",
+          "cited_references": [
+            49
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        }
+      ]
+    },
+    {
+      "technique_id": "T1418",
+      "technique_name": "Software Discovery",
+      "technique_url": "https://attack.mitre.org/techniques/T1418/",
+      "matrix": "Mobile",
+      "procedure_examples": [
+        {
+          "id": "S1061",
+          "name": "AbstractEmu",
+          "description": "AbstractEmu can obtain a list of installed applications.[1]",
+          "cited_references": [
+            1
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0440",
+          "name": "Agent Smith",
+          "description": "Agent Smith obtains the device\u2019s application list.[2]",
+          "cited_references": [
+            2
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "66b302100c62bb9deebc50ef120f3fa1"
+            ],
+            "sha1": [],
+            "sha256": [
+              "1c54b0decc5bd0c74ae80b366a865112c10a790d71d437b6657dc1ac5cf80346"
+            ],
+            "emails": []
+          },
+          "ioc_count": 2
+        },
+        {
+          "id": "S0525",
+          "name": "Android/AdDisplay.Ashas",
+          "description": "Android/AdDisplay.Ashas has checked to see how many apps are installed, and specifically if Facebook or FB Messenger are installed.[3]",
+          "cited_references": [
+            3
+          ],
+          "iocs": {
+            "ips": [
+              "210.10.5.0",
+              "35.198.197.119",
+              "4.4.8.7",
+              "23.59.80.172"
+            ],
+            "md5": [],
+            "sha1": [
+              "32E476EA431C6F0995C75ACC5980BDBEF07C8F7F",
+              "32353fae3082eaeedd6c56bb90836c89893dc42c",
+              "86d48c25d24842bac634c2bd75dbf721bcf4e2ea",
+              "1f54e35729a5409628511b9bf6503863e9353ec9",
+              "f46ef932a5f8e946a274961d5bdd789194bd2a7d",
+              "43fea80444befe79b55e1f05d980261318472dff",
+              "4715bd777d0e76ca954685eb32dc4d16e609824f",
+              "741a95c34d3ad817582d27783551b5c85c4c605b",
+              "31088dc35a864158205e89403e1fb46ef6c2c3cd",
+              "7a8640d4a766c3e4c4707f038c12f30ad7e21876",
+              "1630b926c1732ca0bb2f1150ad491e19030bcbf2",
+              "e97133aaf7d4bf90f93fefb405cb71a287790839",
+              "a24529933f57aa46ee5a9fd3c3f7234a1642fe17",
+              "3095f0f99300c04f5ba877f87ab86636129769b1",
+              "8d5ef663c32c1dbcdd5cd7af14674a02fed30467",
+              "237f9bfe204e857abb51db15d6092d350ad3eb01",
+              "a8e02fbd37d0787ee28d444272d72b894041003a",
+              "6A57D380CDDCD4726ED2CF0E98156BA404112A53",
+              "8421f9f25dd30766f864490c26766d381b89dbee",
+              "e7da1b95e5ddfd2ac71587ad3f95b2bb5c0f365d",
+              "0913a34436d1a7fcd9b6599fba64102352ef2a4a",
+              "ba29f0b4ad14b3d77956ae70d812eae6ac761bee",
+              "adbb603195c1cc33f8317ba9f05ae9b74759e75b",
+              "6e93a24fb64d2f6db2095bb17afa12c34b2c8452",
+              "1382c2990bdce7d0aa081336214b78a06fceef62",
+              "c1c958afa12a4fceb595539c6d208e6b103415d7",
+              "413ce03236d3604c6c15fc8d1ec3c9887633396c",
+              "2b84fb67519487d676844e5744d8d3d1c935c4b7",
+              "6E93A24FB64D2F6DB2095BB17AFA12C34B2C8452",
+              "61E2C86199B2D94ABF2F7508300E3DB44AE1C6F1",
+              "035624f9ac5f76cc38707f796457a34ec2a97946",
+              "188ca2d47e1fe777c6e9223e6f0f487cb5e98f2d",
+              "ddf1f864325b76bc7c0a7cfa452562fe0fd41351",
+              "3bb546880d93e9743ac99ad4295ccaf982920260",
+              "7bc079b1d01686d974888aa5398d6de54fd9d116",
+              "ba5a4220d30579195a83ddc4c0897eec9df59cb7",
+              "3a14407c3a8ef54f9cba8f61a271ab94013340f8",
+              "8ed42a6bcb14396563bb2475528d708c368da316",
+              "c72e92e675afceca23bbe77008d921195114700c",
+              "b084a07fdfd1db25354ad3afea6fa7af497fb7dc",
+              "5205a5d78b58a178c389cd1a7b6651fe5eb7eb09",
+              "5ce9f25dc32ac8b00b9abc3754202e96ef7d66d9",
+              "502a1d6ab73d0aaa4d7821d6568833028b6595ec"
+            ],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 47
+        },
+        {
+          "id": "S0422",
+          "name": "Anubis",
+          "description": "Anubis can collect a list of installed applications to compare to a list of targeted applications.[4]",
+          "cited_references": [
+            4
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "c027ec0f9855529877bc0d57453c5e86",
+              "d293dc32a1d8a6dd7222891cf6d6a4d6",
+              "266b51614845732a9f8e3939280e2834"
+            ],
+            "sha1": [],
+            "sha256": [
+              "c38c675a4342052a18e969e839cce797fef842b9d53032882966a3731ced0a70"
+            ],
+            "emails": []
+          },
+          "ioc_count": 4
+        },
+        {
+          "id": "S1215",
+          "name": "Binary Validator",
+          "description": "Binary Validator has obtained a list of installed applications.[5]",
+          "cited_references": [
+            5
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [
+              "ac2444e7f7b0a4b084ad8c9ae8ac26c8",
+              "3d527800ad9418b025340775eaf6454c",
+              "0603a78f785ae7a5f48c40038151ca0a",
+              "ed1f9e435dc885292eab65620c51f3fb",
+              "07d2143cea9fe70f7a0fcc653a002403",
+              "c66cc1d90cce4e9cb6b631e063c83d61",
+              "da5d3c0d3ad8df77ff6f331066636e42",
+              "c99218578c03cfe347fababc838dd9f2",
+              "adb9e4b7a75eccc37f6941a5cbc7685b",
+              "527bb38d4716c019b65da64d0f851a70"
+            ],
+            "sha1": [
+              "6e9cd17fcc8b14cc860ce980c5e919494a10eec9",
+              "a5a93e8d48fdef8c02066b9020445b50ebc81a8f",
+              "a468613d31c90ac94bbd313bc70c5c6638c91603",
+              "10509067ba5d9d985e932ea77f089491dee1611d"
+            ],
+            "sha256": [
+              "ff2f223542bbc243c1e7c6807e4c80ddad45005bcd78a77f8ec91de29deb2f6e",
+              "64f36b0b8ef62634a3ec15b4a21700d32b3d950a846daef5661b8bbca01789dc",
+              "c2393fceab76776e19848c2ca3c84bea0ed224ac53206c48f1c5fd525ef66306",
+              "7e779a019f250d8cec9761d1230296236a8b714743df42c49ce8daf818d542e7"
+            ],
+            "emails": []
+          },
+          "ioc_count": 18
+        },
+        {
+          "id": "S1079",
+          "name": "BOULDSPY",
+          "description": "BOULDSPY can retrieve the list of installed applications.[6]",
+          "cited_references": [
+            6
+          ],
+          "iocs": {
+            "ips": [
+              "192.99.251.49",
+              "149.56.92.127",
+              "192.99.251.50",
+              "192.99.251.54",
+              "192.99.251.51",
+              "84.234.96.117"
+            ],
+            "md5": [],
+            "sha1": [
+              "5446e0cf2de0a888571ef1d521b9ada7b34ef33e",
+              "73c93be188f88755ed690266063223e141fdb9ff",
+              "f3b135555ae731b5499502f3b69724944ab367d5",
+              "02c4969c45fd7ac913770f9db075eadf9785d3a7",
+              "43a92743c8264a8d06724ab80139c0d31e8292ee",
+              "af999714aec75a64529c59f1e8de4c669adfa97a",
+              "db650b0eaffa21b63ce84d31b2bd09720da9491e",
+              "5168610b73f50661b998e95a74be25bfe749b6ef",
+              "75a6c724f43168346b177a60c81ca179a436246f",
+              "43f5506b960914ab76ffaf531cdd51dd86df22f2",
+              "bc826967c90acc08f1f70aa018f5d13f31521b92",
+              "7208dc915a800fe5c5eaf599084147a8afeba991",
+              "965d118cb80ccdbc6e95e530a314cb4b85ae1b42",
+              "67a3def7ad736df94c8c50947f785c0926142b69",
+              "da3c0cfd432b53a602ce7dc5165848b88411d9c9",
+              "8afc495b6632ce9ef812a971f71ae82d39d7e7e9",
+              "69894818ba1dc8bfffe9fb384abf77d991379aaa",
+              "02ac97b090a6b2a1b14bad839deec7d966f5642c",
+              "63ff362f58c7b6dec8ea365a5dbc6a88ec09dacf",
+              "dd66dcb8db678d10f9589a12745ec2e575e4f5eb",
+              "08fd24e4514793b29b7bd2c29f9e5c15ffc9bada",
+              "7537ac1658100efaf6558eed4a3f732208b393ab"
+            ],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 28
+        },
+        {
+          "id": "C0033",
+          "name": "C0033",
+          "description": "During C0033, PROMETHIUM used StrongPity to obtain a list of installed applications.[7]",
+          "cited_references": [
+            7
+          ],
+          "iocs": {
+            "ips": [
+              "210.10.5.0",
+              "141.255.161.185",
+              "4.4.8.7",
+              "185.12.46.138",
+              "23.59.80.172"
+            ],
+            "md5": [],
+            "sha1": [
+              "E46B76CADBD7261FE750DBB9B0A82F262AFEB298",
+              "5A5910C2C9180382FCF7A939E9909044F0E8918B",
+              "ED02E16F0D57E4AD2D58F95E88356C17D6396658",
+              "5127E75A8FAF1A92D5BD0029AF21548AFA06C1B7",
+              "50F79C7DFABECF04522AEB2AC987A800AB5EC6D7",
+              "5A15F516D5C58B23E19D6A39325B4B5C5590BDE0",
+              "77D6FE30DAC41E1C90BDFAE3F1CFE7091513FB91",
+              "3BFAD08B9AC63AF5ECF9AA59265ED24D0C76D91E",
+              "F1A14070D5D50D5A9952F9A0B4F7CA7FED2199EE",
+              "D44818C061269930E50868445A3418A0780903FE",
+              "D9A71B13D3061BE12EE4905647DDC2F1189F00DE",
+              "F754874A76E3B75A5A5C7FE849DDAE318946973B",
+              "BD40DF3AD0CE0E91ACCA9488A2FE5FEEFE6648A0"
+            ],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 18
+        },
+        {
+          "id": "S0529",
+          "name": "CarbonSteal",
+          "description": "CarbonSteal has looked for specific applications, such as MiCode.[8]",
+          "cited_references": [
+            8
+          ],
+          "iocs": {
+            "ips": [
+              "213.128.81.82"
+            ],
+            "md5": [
+              "9E3E5C9A8C81DB118734DB58FDDE4BA7",
+              "2E41371E988DFD35EC6C5CB30C768883",
+              "6B78E704225D7A46F291C0199163DEFD",
+              "C7F9A4131F59E611A5E6CC4D24C0A164",
+              "1EDA29AD1C59E611A5E6CC4D24C0A164",
+              "22DA29AD1C59E611A5E6CC4D24C0A164",
+              "20DA29AD1C59E611A5E6CC4D24C0A164",
+              "C8F9A4131F59E611A5E6CC4D24C0A164",
+              "21DA29AD1C59E611A5E6CC4D24C0A164",
+              "45BC762CCD0A49C685BA1289BB08957A",
+              "3774040D1759E611A5E6CC4D24C0A164",
+              "1FDA29AD1C59E611A5E6CC4D24C0A164",
+              "5D20892493BFDB11914A8590D31508C8",
+              "7E2172553ADA6737EF917F0D4720B644",
+              "E150E7F3F164E143ED3BE7681DBF40BB",
+              "ab959740ad32f7c72eaa04a4d449c866",
+              "3974040D1759E611A5E6CC4D24C0A164",
+              "250329C2B5F74F01A5CE84902F3FF02D",
+              "C9F9A4131F59E611A5E6CC4D24C0A164",
+              "CAF9A4131F59E611A5E6CC4D24C0A164"
+            ],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 21
+        },
+        {
+          "id": "S0480",
+          "name": "Cerberus",
+          "description": "Cerberus can obtain a list of installed applications.[9]",
+          "cited_references": [
+            9
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1083",
+          "name": "Chameleon",
+          "description": "Chameleon has read the name of application packages.[10]",
+          "cited_references": [
+            10
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1225",
+          "name": "CherryBlos",
+          "description": "CherryBlos has obtained a list of installed cryptocurrency wallet applications.[11]",
+          "cited_references": [
+            11
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0479",
+          "name": "DEFENSOR ID",
+          "description": "DEFENSOR ID can retrieve a list of installed applications.[12]",
+          "cited_references": [
+            12
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0505",
+          "name": "Desert Scorpion",
+          "description": "Desert Scorpion can obtain a list of installed applications.[13]",
+          "cited_references": [
+            13
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0550",
+          "name": "DoubleAgent",
+          "description": "DoubleAgent has accessed the list of installed apps.[8]",
+          "cited_references": [
+            8
+          ],
+          "iocs": {
+            "ips": [
+              "213.128.81.82"
+            ],
+            "md5": [
+              "9E3E5C9A8C81DB118734DB58FDDE4BA7",
+              "2E41371E988DFD35EC6C5CB30C768883",
+              "6B78E704225D7A46F291C0199163DEFD",
+              "C7F9A4131F59E611A5E6CC4D24C0A164",
+              "1EDA29AD1C59E611A5E6CC4D24C0A164",
+              "22DA29AD1C59E611A5E6CC4D24C0A164",
+              "20DA29AD1C59E611A5E6CC4D24C0A164",
+              "C8F9A4131F59E611A5E6CC4D24C0A164",
+              "21DA29AD1C59E611A5E6CC4D24C0A164",
+              "45BC762CCD0A49C685BA1289BB08957A",
+              "3774040D1759E611A5E6CC4D24C0A164",
+              "1FDA29AD1C59E611A5E6CC4D24C0A164",
+              "5D20892493BFDB11914A8590D31508C8",
+              "7E2172553ADA6737EF917F0D4720B644",
+              "E150E7F3F164E143ED3BE7681DBF40BB",
+              "ab959740ad32f7c72eaa04a4d449c866",
+              "3974040D1759E611A5E6CC4D24C0A164",
+              "250329C2B5F74F01A5CE84902F3FF02D",
+              "C9F9A4131F59E611A5E6CC4D24C0A164",
+              "CAF9A4131F59E611A5E6CC4D24C0A164"
+            ],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 21
+        },
+        {
+          "id": "S0478",
+          "name": "EventBot",
+          "description": "EventBot can collect a list of installed applications.[14]",
+          "cited_references": [
+            14
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0405",
+          "name": "Exodus",
+          "description": "Exodus Two can obtain a list of installed applications.[15]",
+          "cited_references": [
+            15
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0509",
+          "name": "FakeSpy",
+          "description": "FakeSpy can collect a list of installed applications.[16]",
+          "cited_references": [
+            16
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0408",
+          "name": "FlexiSpy",
+          "description": "FlexiSpy can retrieve a list of installed applications.[17]",
+          "cited_references": [
+            17
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0423",
+          "name": "Ginp",
+          "description": "Ginp can obtain a list of installed applications.[18]",
+          "cited_references": [
+            18
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1231",
+          "name": "GodFather",
+          "description": "GodFather has gathered a list of installed applications.[19][20]",
+          "cited_references": [
+            19,
+            20
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0535",
+          "name": "Golden Cup",
+          "description": "Golden Cup can obtain a list of installed applications.[21]",
+          "cited_references": [
+            21
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0551",
+          "name": "GoldenEagle",
+          "description": "GoldenEagle has collected a list of installed application names.[8]",
+          "cited_references": [
+            8
+          ],
+          "iocs": {
+            "ips": [
+              "213.128.81.82"
+            ],
+            "md5": [
+              "9E3E5C9A8C81DB118734DB58FDDE4BA7",
+              "2E41371E988DFD35EC6C5CB30C768883",
+              "6B78E704225D7A46F291C0199163DEFD",
+              "C7F9A4131F59E611A5E6CC4D24C0A164",
+              "1EDA29AD1C59E611A5E6CC4D24C0A164",
+              "22DA29AD1C59E611A5E6CC4D24C0A164",
+              "20DA29AD1C59E611A5E6CC4D24C0A164",
+              "C8F9A4131F59E611A5E6CC4D24C0A164",
+              "21DA29AD1C59E611A5E6CC4D24C0A164",
+              "45BC762CCD0A49C685BA1289BB08957A",
+              "3774040D1759E611A5E6CC4D24C0A164",
+              "1FDA29AD1C59E611A5E6CC4D24C0A164",
+              "5D20892493BFDB11914A8590D31508C8",
+              "7E2172553ADA6737EF917F0D4720B644",
+              "E150E7F3F164E143ED3BE7681DBF40BB",
+              "ab959740ad32f7c72eaa04a4d449c866",
+              "3974040D1759E611A5E6CC4D24C0A164",
+              "250329C2B5F74F01A5CE84902F3FF02D",
+              "C9F9A4131F59E611A5E6CC4D24C0A164",
+              "CAF9A4131F59E611A5E6CC4D24C0A164"
+            ],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 21
+        },
+        {
+          "id": "S0421",
+          "name": "GolfSpy",
+          "description": "GolfSpy can obtain a list of installed applications.[22]",
+          "cited_references": [
+            22
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0536",
+          "name": "GPlayed",
+          "description": "GPlayed can collect a list of installed applications.[23]",
+          "cited_references": [
+            23
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0544",
+          "name": "HenBox",
+          "description": "HenBox can obtain a list of running apps.[24]",
+          "cited_references": [
+            24
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1077",
+          "name": "Hornbill",
+          "description": "Hornbill can search for installed applications such as WhatsApp.[25]",
+          "cited_references": [
+            25
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0463",
+          "name": "INSOMNIA",
+          "description": "INSOMNIA can obtain a list of installed non-Apple applications.[26]",
+          "cited_references": [
+            26
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1185",
+          "name": "LightSpy",
+          "description": "LightSpy has accessed a list of installed applications.[27][28][29][30]",
+          "cited_references": [
+            27,
+            28,
+            29,
+            30
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0485",
+          "name": "Mandrake",
+          "description": "Mandrake can obtain a list of installed applications.[31]",
+          "cited_references": [
+            31
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0407",
+          "name": "Monokle",
+          "description": "Monokle can list applications installed on the device.[32]",
+          "cited_references": [
+            32
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "C0054",
+          "name": "Operation Triangulation",
+          "description": "During Operation Triangulation, the threat actors have obtained a list of installed applications.[33]",
+          "cited_references": [
+            33
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0399",
+          "name": "Pallas",
+          "description": "Pallas retrieves a list of all applications installed on the device.[34]",
+          "cited_references": [
+            34
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0316",
+          "name": "Pegasus for Android",
+          "description": "Pegasus for Android accesses the list of installed applications.[35]",
+          "cited_references": [
+            35
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1241",
+          "name": "RatMilad",
+          "description": "RatMilad has collected package names.[36]",
+          "cited_references": [
+            36
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0539",
+          "name": "Red Alert 2.0",
+          "description": "Red Alert 2.0 can obtain the running application.[37]",
+          "cited_references": [
+            37
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0403",
+          "name": "Riltok",
+          "description": "Riltok can retrieve a list of installed applications. Installed application names are then checked against an adversary-defined list of targeted applications.[38]",
+          "cited_references": [
+            38
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0411",
+          "name": "Rotexy",
+          "description": "Rotexy retrieves a list of installed applications and sends it to the command and control server.[39]",
+          "cited_references": [
+            39
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1062",
+          "name": "S.O.V.A.",
+          "description": "S.O.V.A. can search for installed applications that match a list of targets.[40]",
+          "cited_references": [
+            40
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0328",
+          "name": "Stealth Mango",
+          "description": "Stealth Mango uploads information about installed packages.[41]",
+          "cited_references": [
+            41
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1082",
+          "name": "Sunbird",
+          "description": "Sunbird can exfiltrate a list of installed applications.[25]",
+          "cited_references": [
+            25
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1069",
+          "name": "TangleBot",
+          "description": "TangleBot can obtain a list of installed applications.[42]",
+          "cited_references": [
+            42
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0545",
+          "name": "TERRACOTTA",
+          "description": "TERRACOTTA can obtain a list of installed apps.[43]",
+          "cited_references": [
+            43
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0558",
+          "name": "Tiktok Pro",
+          "description": "Tiktok Pro can obtain a list of installed applications.[44]",
+          "cited_references": [
+            44
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0424",
+          "name": "Triada",
+          "description": "Triada is able to modify code within the com.android.systemui application to gain access to GET_REAL_TASKS permissions. This permission enables access to information about applications currently on the foreground and other recently used apps.[45]",
+          "cited_references": [
+            45
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S1216",
+          "name": "TriangleDB",
+          "description": "TriangleDB has obtained a list of installed applications.[33]",
+          "cited_references": [
+            33
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0427",
+          "name": "TrickMo",
+          "description": "TrickMo can collect a list of installed applications.[46]",
+          "cited_references": [
+            46
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0418",
+          "name": "ViceLeaker",
+          "description": "ViceLeaker can obtain a list of installed applications.[47]",
+          "cited_references": [
+            47
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0489",
+          "name": "WolfRAT",
+          "description": "WolfRAT can obtain a list of installed applications.[48]",
+          "cited_references": [
+            48
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        },
+        {
+          "id": "S0311",
+          "name": "YiSpecter",
+          "description": "YiSpecter has collected information about installed applications.[49]",
+          "cited_references": [
+            49
+          ],
+          "iocs": {
+            "ips": [],
+            "md5": [],
+            "sha1": [],
+            "sha256": [],
+            "emails": []
+          },
+          "ioc_count": 0
+        }
+      ]
+    }
+  ]
+}

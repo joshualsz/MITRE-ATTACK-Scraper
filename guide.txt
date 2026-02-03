@@ -1,0 +1,5 @@
+# For files
+python ioc_tool.py test_report.txt
+
+# For URLs
+python ioc_tool.py https://example.com/threat-report

@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://medium.com/mitre-attack/",
+    "ips": [],
+    "md5": [
+      "bbf5c2f8c32b9784cc263ebeeb5e6020",
+      "394474ced050e3911ae2249ecc774921"
+    ],
+    "sha1": [
+      "d716e5e63bd07127a9dac70bb03a74b85443602e"
+    ],
+    "sha256": [
+      "167cff2a3d17ac1e64d0762539978f2d54c0058886e8b3c8a03a725a83012ec0",
+      "10fd5c419ac61637245384e7099e131627900034828f4f386bdaa47a74eae156",
+      "5d8de952517e8160e40ef9841c781cdc14a5db313057fa3c3de41c6f5b494b19",
+      "bc1f8416df0cad099e43cda2872716e5864f18a73bda2a7547ea082aca9b5632"
+    ],
+    "emails": [
+      "pressinquiries@medium.com"
+    ]
+  },
+  {
+    "url": "https://medium.com/mitre-attack/attack-v18-8f82d839ee9e",
+    "ips": [
+      "35.15.5.5",
+      "1.166.84.84",
+      "15.35.5.5"
+    ],
+    "md5": [
+      "394474ced050e3911ae2249ecc774921",
+      "7279431d9d29a4513007ab1d2aaa8d75"
+    ],
+    "sha1": [
+      "88d547fb1d8245c12cb2a3f1e6b5aa3e35b1ac51"
+    ],
+    "sha256": [
+      "10fd5c419ac61637245384e7099e131627900034828f4f386bdaa47a74eae156",
+      "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "167cff2a3d17ac1e64d0762539978f2d54c0058886e8b3c8a03a725a83012ec0",
+      "bc1f8416df0cad099e43cda2872716e5864f18a73bda2a7547ea082aca9b5632",
+      "5d8de952517e8160e40ef9841c781cdc14a5db313057fa3c3de41c6f5b494b19"
+    ],
+    "emails": [
+      "pressinquiries@medium.com"
+    ]
+  },
+  {
+    "url": "https://docs.microsoft.com/en-us/powershell/scripting/learn/remoting/running-remote-commands?view=powershell-7.1",
+    "ips": [
+      "3.6.1.8",
+      "2.2.2.6"
+    ],
+    "md5": [
+      "324f5304bb34a7c057a2f83931d48f48"
+    ],
+    "sha1": [
+      "a9cf20c6a0df482d04decbba32d9444805d4b618"
+    ],
+    "sha256": [],
+    "emails": []
+  },
+  {
+    "url": "https://tools.cisco.com/security/center/resources/integrity_assurance.html#23",
+    "ips": [],
+    "md5": [
+      "1edd0985da7f1a490729fd0aaf9c0bd7",
+      "FCEBD3E1AF32221091E920D5960CAE45",
+      "0c5be63c4e339707efb7881fde7d5324",
+      "E383BF779E137367839593EFA8F0F725",
+      "e383bf779e137367839593efa8f0f725"
+    ],
+    "sha1": [],
+    "sha256": [],
+    "emails": [
+      "ciccaronedciccaro@cisco.com",
+      "export@cisco.com.<br",
+      "kampanakispkampana@cisco.com",
+      "brouckaertxabrouck@cisco.com",
+      "crescenzosdecresc@cisco.com"
+    ]
+  },
+  {
+    "url": "https://www.thepythoncode.com/article/executing-bash-commands-remotely-in-python",
+    "ips": [],
+    "md5": [],
+    "sha1": [],
+    "sha256": [
+      "954d358a0801fec851d710c1a16713131c8ee4b9fe2a72817ee97b9484783c30"
+    ],
+    "emails": []
+  }
+]

@@ -1,0 +1,14 @@
+THREAT REPORT: APT28 Campaign
+
+The threat actors used the following infrastructure:
+- C2 Server: hxxps://malicious-domain[.]com/payload
+- Backup C2: 192.168.1[.]100
+- Email: attacker@evil[.]net
+
+File hashes observed:
+MD5: 5d41402abc4b2a76b9719d911017c592
+SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+Additional indicators:
+- Domain: phishing-site[.]org
+- IP: 10.0.0[.]50
